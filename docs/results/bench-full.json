@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "machine": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_count": 10,
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "load_average_1m_at_start": 1.17,
+  "load_average_1m_at_end": 1.27,
+  "sqlite_settings": {
+    "sqlite_version": "3.55.0",
+    "journal_mode": "wal",
+    "synchronous": "FULL",
+    "fullfsync": false,
+    "busy_timeout_ms": 5000,
+    "wal_autocheckpoint_pages": 1000,
+    "page_size": 4096
+  },
+  "payload_bytes": 124,
+  "enqueue": [
+    {
+      "jobs": 20000,
+      "batch": 1,
+      "synchronous": "NORMAL",
+      "fullfsync": false,
+      "seconds": 0.7932,
+      "jobs_per_second": 25214.7
+    },
+    {
+      "jobs": 20000,
+      "batch": 1,
+      "synchronous": "FULL",
+      "fullfsync": false,
+      "seconds": 1.3567,
+      "jobs_per_second": 14742.1
+    },
+    {
+      "jobs": 20000,
+      "batch": 100,
+      "synchronous": "NORMAL",
+      "fullfsync": false,
+      "seconds": 0.1557,
+      "jobs_per_second": 128450.1
+    },
+    {
+      "jobs": 500,
+      "batch": 1,
+      "synchronous": "FULL",
+      "fullfsync": true,
+      "seconds": 1.9829,
+      "jobs_per_second": 252.2
+    }
+  ],
+  "end_to_end": [
+    {
+      "jobs": 20000,
+      "workers": 1,
+      "work_ms": 0.0,
+      "synchronous": "FULL",
+      "seconds": 3.0971,
+      "jobs_per_second": 6457.6,
+      "claims": 20000,
+      "claim_p50_ms": 0.087,
+      "claim_p99_ms": 0.122,
+      "claim_max_ms": 2.287,
+      "ack_p50_ms": 0.06,
+      "ack_p99_ms": 0.086,
+      "unfinished": 0
+    },
+    {
+      "jobs": 20000,
+      "workers": 4,
+      "work_ms": 0.0,
+      "synchronous": "FULL",
+      "seconds": 3.221,
+      "jobs_per_second": 6209.2,
+      "claims": 20000,
+      "claim_p50_ms": 0.088,
+      "claim_p99_ms": 0.129,
+      "claim_max_ms": 1744.972,
+      "ack_p50_ms": 0.06,
+      "ack_p99_ms": 0.087,
+      "unfinished": 0
+    },
+    {
+      "jobs": 20000,
+      "workers": 8,
+      "work_ms": 0.0,
+      "synchronous": "FULL",
+      "seconds": 3.2265,
+      "jobs_per_second": 6198.7,
+      "claims": 20000,
+      "claim_p50_ms": 0.088,
+      "claim_p99_ms": 0.129,
+      "claim_max_ms": 1904.278,
+      "ack_p50_ms": 0.06,
+      "ack_p99_ms": 0.088,
+      "unfinished": 0
+    }
+  ]
+}

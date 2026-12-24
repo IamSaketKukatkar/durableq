@@ -1,0 +1,32 @@
+{
+  "totals": {
+    "runs": 10000,
+    "runs_with_violations": 0,
+    "failed_invariants": {},
+    "jobs": 1200000,
+    "done": 1176086,
+    "dead": 23914,
+    "deliveries": 1501929,
+    "kills": 110217,
+    "pauses": 82154,
+    "duplicate_runs": 77433,
+    "duplicate_causes": {
+      "killed": 58540,
+      "paused": 18893,
+      "stalled": 0
+    },
+    "stale_acks_refused": 36095,
+    "stale_writes_fenced": 7499,
+    "dead_after_faults_only": 1,
+    "duplicate_rate": 0.06584,
+    "first_failing": null,
+    "mode": "simulation",
+    "date": "2026-12-24",
+    "jobs_per_run": 120,
+    "workers": 4,
+    "lease": 1.0,
+    "bug": null,
+    "wall_seconds": 185.4
+  },
+  "failing_seeds": []
+}

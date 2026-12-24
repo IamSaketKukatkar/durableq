@@ -1,0 +1,16 @@
+macOS-26.6-arm64-arm-64bit, 10 CPUs, Python 3.12.16, SQLite 3.55.0
+load average (1 min): 1.17 at start, 1.27 at end
+journal_mode=wal busy_timeout=5000ms wal_autocheckpoint=1000 pages page_size=4096 payload=124 bytes
+
+enqueue (one producer)
+synchronous     jobs/txn  jobs   seconds  jobs/s
+NORMAL          1         20000  0.79     25,215
+FULL            1         20000  1.36     14,742
+NORMAL          100       20000  0.16     128,450
+FULL+fullfsync  1         500    1.98     252
+
+end to end: claim + ack (synchronous=FULL)
+handler ms  workers  jobs   seconds  jobs/s  claim p50 ms  claim p99 ms  ack p50 ms  ack p99 ms
+0           1        20000  3.10     6,458   0.087         0.122         0.060       0.086
+0           4        20000  3.22     6,209   0.088         0.129         0.060       0.087
+0           8        20000  3.23     6,199   0.088         0.129         0.060       0.088

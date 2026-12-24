@@ -1,0 +1,9 @@
+mode: simulation   PLANTED BUG: lease-never-expires
+runs: 2000   jobs: 240000   deliveries: 236686   workers per run: 4   lease: 1 s
+faults: 52939 hard kills, 36719 pauses longer than the lease
+finished: 188853 done, 3773 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 0 (0.00% of done jobs): 0 after a kill, 0 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 0   stale side effects a fenced resource would drop: 0
+RESULT: 1999 of 2000 runs broke an invariant: completed (1999 runs)
+first: seed 1, completed, job 18: never finished: still 'leased' after 1 attempt(s)
+wall time: 148.7 s

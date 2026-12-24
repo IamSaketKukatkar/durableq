@@ -1,0 +1,1610 @@
+{
+  "totals": {
+    "runs": 10,
+    "runs_with_violations": 10,
+    "failed_invariants": {
+      "completed": 10
+    },
+    "jobs": 15000,
+    "done": 13894,
+    "dead": 295,
+    "deliveries": 16601,
+    "kills": 532,
+    "pauses": 252,
+    "duplicate_runs": 0,
+    "duplicate_causes": {
+      "killed": 0,
+      "paused": 0,
+      "stalled": 0
+    },
+    "stale_acks_refused": 0,
+    "stale_writes_fenced": 0,
+    "dead_after_faults_only": 0,
+    "duplicate_rate": 0.0,
+    "first_failing": {
+      "seed": 1000,
+      "invariant": "completed",
+      "job": 90,
+      "detail": "never finished: still 'leased' after 1 attempt(s)"
+    },
+    "mode": "real processes (sigstop pauses)",
+    "date": "2026-12-24",
+    "jobs_per_run": 1500,
+    "workers": 6,
+    "lease": 1.0,
+    "bug": "lease-never-expires",
+    "wall_seconds": 273.0
+  },
+  "runs": [
+    {
+      "seed": 1000,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 90,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 90,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 98,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 101,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 134,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 165,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 242,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 252,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 256,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 271,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 293,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 308,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 339,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 359,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 367,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 403,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 409,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 420,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 428,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 436,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 444,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        }
+      ],
+      "kills": 57,
+      "pauses": 27,
+      "stats": {
+        "jobs": 1500,
+        "done": 1382,
+        "dead": 23,
+        "poison_jobs": 26,
+        "dead_after_faults_only": 0,
+        "deliveries": 1624,
+        "handler_runs_completed": 1390,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 57,
+        "pauses": 27,
+        "self_reported_stalls": 19,
+        "ledger_records": 6307
+      },
+      "seconds": 29.27,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 63,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1001,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 66,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 66,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 84,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 86,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 108,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 130,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 139,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 209,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 221,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 288,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 304,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 306,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 318,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 329,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 373,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 473,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 544,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 558,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 587,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 606,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 665,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 50,
+      "pauses": 19,
+      "stats": {
+        "jobs": 1500,
+        "done": 1390,
+        "dead": 34,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1671,
+        "handler_runs_completed": 1396,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 50,
+        "pauses": 19,
+        "self_reported_stalls": 9,
+        "ledger_records": 6442
+      },
+      "seconds": 26.34,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 56,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1002,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 63,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 63,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 67,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 251,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 280,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 296,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 306,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 342,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 356,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 439,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 452,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 454,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 484,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 493,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 497,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 509,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 582,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 583,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 602,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 625,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 671,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        }
+      ],
+      "kills": 58,
+      "pauses": 25,
+      "stats": {
+        "jobs": 1500,
+        "done": 1412,
+        "dead": 22,
+        "poison_jobs": 25,
+        "dead_after_faults_only": 0,
+        "deliveries": 1669,
+        "handler_runs_completed": 1422,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 58,
+        "pauses": 25,
+        "self_reported_stalls": 15,
+        "ledger_records": 6445
+      },
+      "seconds": 25.8,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 64,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1003,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 85,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 85,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 180,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 217,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 241,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 276,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 279,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 312,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 315,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 347,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 388,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 394,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 396,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 399,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 414,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 457,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 464,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 470,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 539,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 546,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 548,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 51,
+      "pauses": 18,
+      "stats": {
+        "jobs": 1500,
+        "done": 1381,
+        "dead": 26,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1643,
+        "handler_runs_completed": 1384,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 51,
+        "pauses": 18,
+        "self_reported_stalls": 9,
+        "ledger_records": 6341
+      },
+      "seconds": 24.05,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 57,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1004,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 5,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 5,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 14,
+          "detail": "never finished: still 'leased' after 3 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 19,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 150,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 242,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 246,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 311,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 356,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 362,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 498,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 499,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 553,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 554,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 585,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 586,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 618,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 643,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 686,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 744,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 748,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 55,
+      "pauses": 31,
+      "stats": {
+        "jobs": 1500,
+        "done": 1384,
+        "dead": 22,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1634,
+        "handler_runs_completed": 1388,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 55,
+        "pauses": 31,
+        "self_reported_stalls": 17,
+        "ledger_records": 6351
+      },
+      "seconds": 30.09,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 61,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1005,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 51,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 51,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 69,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 90,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 236,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 351,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 353,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 390,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 452,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 516,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 521,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 582,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 593,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 595,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 613,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 623,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 655,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 666,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 674,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 742,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 787,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        }
+      ],
+      "kills": 50,
+      "pauses": 24,
+      "stats": {
+        "jobs": 1500,
+        "done": 1402,
+        "dead": 33,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1698,
+        "handler_runs_completed": 1406,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 50,
+        "pauses": 24,
+        "self_reported_stalls": 16,
+        "ledger_records": 6556
+      },
+      "seconds": 27.36,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 56,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1006,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 17,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 17,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 66,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 133,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 145,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 191,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 196,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 203,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 260,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 279,
+          "detail": "never finished: still 'leased' after 3 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 280,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 282,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 308,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 327,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 341,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 372,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 383,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 386,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 415,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 420,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 478,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 47,
+      "pauses": 27,
+      "stats": {
+        "jobs": 1500,
+        "done": 1342,
+        "dead": 37,
+        "poison_jobs": 39,
+        "dead_after_faults_only": 0,
+        "deliveries": 1617,
+        "handler_runs_completed": 1349,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 47,
+        "pauses": 27,
+        "self_reported_stalls": 12,
+        "ledger_records": 6218
+      },
+      "seconds": 25.19,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 53,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1007,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 110,
+        "detail": "never finished: still 'leased' after 2 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 110,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 117,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 165,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 200,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 246,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 256,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 274,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 458,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 488,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 547,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 554,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 566,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 568,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 573,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 597,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 617,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 628,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 696,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 701,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 706,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        }
+      ],
+      "kills": 55,
+      "pauses": 26,
+      "stats": {
+        "jobs": 1500,
+        "done": 1396,
+        "dead": 39,
+        "poison_jobs": 40,
+        "dead_after_faults_only": 0,
+        "deliveries": 1713,
+        "handler_runs_completed": 1401,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 55,
+        "pauses": 26,
+        "self_reported_stalls": 16,
+        "ledger_records": 6570
+      },
+      "seconds": 27.14,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 61,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1008,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 35,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 35,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 67,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 86,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 102,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 130,
+          "detail": "never finished: still 'leased' after 2 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 147,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 259,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 333,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 354,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 414,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 461,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 466,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 477,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 492,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 513,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 565,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 568,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 586,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 588,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 598,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 58,
+      "pauses": 28,
+      "stats": {
+        "jobs": 1500,
+        "done": 1402,
+        "dead": 28,
+        "poison_jobs": 29,
+        "dead_after_faults_only": 0,
+        "deliveries": 1659,
+        "handler_runs_completed": 1409,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 58,
+        "pauses": 28,
+        "self_reported_stalls": 16,
+        "ledger_records": 6435
+      },
+      "seconds": 29.12,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 64,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1009,
+      "ok": false,
+      "failed": [
+        "completed"
+      ],
+      "first_violation": {
+        "invariant": "completed",
+        "job": 61,
+        "detail": "never finished: still 'leased' after 1 attempt(s)"
+      },
+      "violations": [
+        {
+          "invariant": "completed",
+          "job": 61,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 112,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 131,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 154,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 201,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 216,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 293,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 327,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 370,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 388,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 424,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 432,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 449,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 460,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 467,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 534,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 538,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 565,
+          "detail": "never finished: still 'leased' after 1 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 606,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        },
+        {
+          "invariant": "completed",
+          "job": 613,
+          "detail": "never finished: still 'ready' after 0 attempt(s)"
+        }
+      ],
+      "kills": 51,
+      "pauses": 27,
+      "stats": {
+        "jobs": 1500,
+        "done": 1403,
+        "dead": 31,
+        "poison_jobs": 33,
+        "dead_after_faults_only": 0,
+        "deliveries": 1673,
+        "handler_runs_completed": 1409,
+        "duplicate_runs": 0,
+        "duplicate_rate": 0.0,
+        "duplicate_causes": {
+          "killed": 0,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 0,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 0,
+        "kills": 51,
+        "pauses": 27,
+        "self_reported_stalls": 10,
+        "ledger_records": 6465
+      },
+      "seconds": 26.75,
+      "stuck": true,
+      "workers": 6,
+      "worker_processes_started": 57,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "lease-never-expires",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    }
+  ]
+}

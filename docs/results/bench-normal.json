@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-24",
+  "machine": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_count": 10,
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "load_average_1m_at_start": 1.11,
+  "load_average_1m_at_end": 1.17,
+  "sqlite_settings": {
+    "sqlite_version": "3.55.0",
+    "journal_mode": "wal",
+    "synchronous": "NORMAL",
+    "fullfsync": false,
+    "busy_timeout_ms": 5000,
+    "wal_autocheckpoint_pages": 1000,
+    "page_size": 4096
+  },
+  "payload_bytes": 124,
+  "enqueue": [
+    {
+      "jobs": 20000,
+      "batch": 1,
+      "synchronous": "NORMAL",
+      "fullfsync": false,
+      "seconds": 0.8086,
+      "jobs_per_second": 24734.4
+    },
+    {
+      "jobs": 20000,
+      "batch": 1,
+      "synchronous": "FULL",
+      "fullfsync": false,
+      "seconds": 1.3829,
+      "jobs_per_second": 14462.7
+    },
+    {
+      "jobs": 20000,
+      "batch": 100,
+      "synchronous": "NORMAL",
+      "fullfsync": false,
+      "seconds": 0.1554,
+      "jobs_per_second": 128717.8
+    },
+    {
+      "jobs": 500,
+      "batch": 1,
+      "synchronous": "FULL",
+      "fullfsync": true,
+      "seconds": 1.971,
+      "jobs_per_second": 253.7
+    }
+  ],
+  "end_to_end": [
+    {
+      "jobs": 20000,
+      "workers": 1,
+      "work_ms": 0.0,
+      "synchronous": "NORMAL",
+      "seconds": 1.9849,
+      "jobs_per_second": 10076.2,
+      "claims": 20000,
+      "claim_p50_ms": 0.055,
+      "claim_p99_ms": 0.09,
+      "claim_max_ms": 3.506,
+      "ack_p50_ms": 0.03,
+      "ack_p99_ms": 0.055,
+      "unfinished": 0
+    },
+    {
+      "jobs": 20000,
+      "workers": 4,
+      "work_ms": 0.0,
+      "synchronous": "NORMAL",
+      "seconds": 2.0312,
+      "jobs_per_second": 9846.5,
+      "claims": 20000,
+      "claim_p50_ms": 0.055,
+      "claim_p99_ms": 0.105,
+      "claim_max_ms": 483.384,
+      "ack_p50_ms": 0.03,
+      "ack_p99_ms": 0.063,
+      "unfinished": 0
+    },
+    {
+      "jobs": 20000,
+      "workers": 8,
+      "work_ms": 0.0,
+      "synchronous": "NORMAL",
+      "seconds": 2.0962,
+      "jobs_per_second": 9541.0,
+      "claims": 20000,
+      "claim_p50_ms": 0.055,
+      "claim_p99_ms": 0.137,
+      "claim_max_ms": 865.363,
+      "ack_p50_ms": 0.03,
+      "ack_p99_ms": 0.073,
+      "unfinished": 0
+    },
+    {
+      "jobs": 4000,
+      "workers": 1,
+      "work_ms": 5.0,
+      "synchronous": "NORMAL",
+      "seconds": 28.5482,
+      "jobs_per_second": 140.1,
+      "claims": 4000,
+      "claim_p50_ms": 0.215,
+      "claim_p99_ms": 0.355,
+      "claim_max_ms": 5.51,
+      "ack_p50_ms": 0.128,
+      "ack_p99_ms": 0.245,
+      "unfinished": 0
+    },
+    {
+      "jobs": 4000,
+      "workers": 4,
+      "work_ms": 5.0,
+      "synchronous": "NORMAL",
+      "seconds": 7.5458,
+      "jobs_per_second": 530.1,
+      "claims": 4000,
+      "claim_p50_ms": 0.243,
+      "claim_p99_ms": 1.83,
+      "claim_max_ms": 4.905,
+      "ack_p50_ms": 0.159,
+      "ack_p99_ms": 4.725,
+      "unfinished": 0
+    },
+    {
+      "jobs": 4000,
+      "workers": 8,
+      "work_ms": 5.0,
+      "synchronous": "NORMAL",
+      "seconds": 4.8951,
+      "jobs_per_second": 817.2,
+      "claims": 4000,
+      "claim_p50_ms": 0.253,
+      "claim_p99_ms": 4.773,
+      "claim_max_ms": 162.241,
+      "ack_p50_ms": 0.274,
+      "ack_p99_ms": 27.194,
+      "unfinished": 0
+    }
+  ]
+}

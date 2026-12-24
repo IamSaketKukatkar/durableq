@@ -1,0 +1,1639 @@
+{
+  "totals": {
+    "runs": 10,
+    "runs_with_violations": 10,
+    "failed_invariants": {
+      "lease-overlap": 10,
+      "fifo-group": 10,
+      "duplicates": 8,
+      "stale-ack": 8
+    },
+    "jobs": 15000,
+    "done": 14684,
+    "dead": 316,
+    "deliveries": 18353,
+    "kills": 516,
+    "pauses": 247,
+    "duplicate_runs": 743,
+    "duplicate_causes": {
+      "killed": 714,
+      "paused": 8,
+      "stalled": 0
+    },
+    "stale_acks_refused": 683,
+    "stale_writes_fenced": 90,
+    "dead_after_faults_only": 0,
+    "duplicate_rate": 0.050599,
+    "first_failing": {
+      "seed": 1000,
+      "invariant": "lease-overlap",
+      "job": 12,
+      "detail": "w3 (token 2) got the job at 1798123358.2729 while w1 (token 1, job 12) still held a valid lease until 1798123358.2982"
+    },
+    "mode": "real processes (sigstop pauses)",
+    "date": "2026-12-24",
+    "jobs_per_run": 1500,
+    "workers": 6,
+    "lease": 1.0,
+    "bug": "claim-no-txn",
+    "wall_seconds": 268.9
+  },
+  "runs": [
+    {
+      "seed": 1000,
+      "ok": false,
+      "failed": [
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "lease-overlap",
+        "job": 12,
+        "detail": "w3 (token 2) got the job at 1798123358.2729 while w1 (token 1, job 12) still held a valid lease until 1798123358.2982"
+      },
+      "violations": [
+        {
+          "invariant": "lease-overlap",
+          "job": 12,
+          "detail": "w3 (token 2) got the job at 1798123358.2729 while w1 (token 1, job 12) still held a valid lease until 1798123358.2982"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 17,
+          "detail": "w6 (token 5) got the job at 1798123358.2819 while w4 (token 4, job 17) still held a valid lease until 1798123358.2941"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 137,
+          "detail": "w4 (token 22) got the job at 1798123358.3646 while w5 (token 21, job 137) still held a valid lease until 1798123358.3934"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 137,
+          "detail": "w6 (token 20) got the job at 1798123358.3648 while w5 (token 21, job 137) still held a valid lease until 1798123358.3934"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 152,
+          "detail": "w6 (token 24) got the job at 1798123358.3941 while w4 (token 26, job 152) still held a valid lease until 1798123358.4158"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 257,
+          "detail": "w1 (token 41) got the job at 1798123358.4875 while w5 (token 42, job 257) still held a valid lease until 1798123358.5110"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 516,
+          "detail": "w11 (token 216) got the job at 1798123360.5871 while w3 (token 217, job 516) still held a valid lease until 1798123360.6134"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 691,
+          "detail": "w13 (token 335) got the job at 1798123361.1803 while w10 (token 336, job 691) still held a valid lease until 1798123361.2068"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1034,
+          "detail": "w10 (token 247) got the job at 1798123360.7202 while w11 (token 246, job 1034) still held a valid lease until 1798123360.7528"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1036,
+          "detail": "w5 (token 146) got the job at 1798123360.1469 while w1 (token 147, job 1036) still held a valid lease until 1798123360.1750"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1306,
+          "detail": "w10 (token 227) got the job at 1798123360.6390 while w3 (token 226, job 1306) still held a valid lease until 1798123360.6589"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1392,
+          "detail": "w9 (token 194) got the job at 1798123360.4900 while w3 (token 193, job 1392) still held a valid lease until 1798123360.5091"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1412,
+          "detail": "w11 (token 200) got the job at 1798123360.5141 while w10 (token 199, job 1412) still held a valid lease until 1798123360.5289"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1425,
+          "detail": "w9 (token 251) got the job at 1798123360.7478 while w10 (token 252, job 1425) still held a valid lease until 1798123360.7590"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1450,
+          "detail": "w8 (token 204) got the job at 1798123360.5308 while w10 (token 203, job 1450) still held a valid lease until 1798123360.5560"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1486,
+          "detail": "w8 (token 210) got the job at 1798123360.5564 while w10 (token 209, job 1486) still held a valid lease until 1798123360.5851"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 114,
+          "detail": "w11 (token 267) got the job at 1798123360.8046 while w10 (token 266, job 114) still held a valid lease until 1798123360.8315"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 159,
+          "detail": "w3 (token 278) got the job at 1798123360.8545 while w11 (token 277, job 159) still held a valid lease until 1798123360.8783"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 182,
+          "detail": "w12 (token 285) got the job at 1798123360.8804 while w3 (token 284, job 182) still held a valid lease until 1798123360.9046"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 219,
+          "detail": "w3 (token 296) got the job at 1798123360.9337 while w9 (token 295, job 219) still held a valid lease until 1798123360.9593"
+        }
+      ],
+      "kills": 63,
+      "pauses": 31,
+      "stats": {
+        "jobs": 1500,
+        "done": 1474,
+        "dead": 26,
+        "poison_jobs": 26,
+        "dead_after_faults_only": 0,
+        "deliveries": 1839,
+        "handler_runs_completed": 1557,
+        "duplicate_runs": 83,
+        "duplicate_rate": 0.056309,
+        "duplicate_causes": {
+          "killed": 81,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 77,
+        "stale_nacks_refused": 17,
+        "stale_writes_fenced": 6,
+        "leases_lost": 16,
+        "kills": 63,
+        "pauses": 31,
+        "self_reported_stalls": 24,
+        "ledger_records": 7163
+      },
+      "seconds": 32.22,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 69,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1001,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 882,
+        "detail": "ack from w8 with token 368 was accepted although token 369 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 882,
+          "detail": "ack from w8 with token 368 was accepted although token 369 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 85,
+          "detail": "ack from w2 with token 546 was accepted although token 547 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 6,
+          "detail": "w4 (token 2) got the job at 1798123390.6799 while w6 (token 1, job 6) still held a valid lease until 1798123390.6965"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 6,
+          "detail": "w3 (token 5) got the job at 1798123390.6799 while w4 (token 2, job 6) still held a valid lease until 1798123390.7018"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 6,
+          "detail": "w5 (token 3) got the job at 1798123390.6800 while w4 (token 2, job 6) still held a valid lease until 1798123390.7018"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 6,
+          "detail": "w1 (token 4) got the job at 1798123390.6800 while w4 (token 2, job 6) still held a valid lease until 1798123390.7018"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 257,
+          "detail": "w3 (token 50) got the job at 1798123390.8804 while w6 (token 51, job 257) still held a valid lease until 1798123390.8936"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 258,
+          "detail": "w6 (token 53) got the job at 1798123390.8937 while w3 (token 52, job 258) still held a valid lease until 1798123390.9056"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 344,
+          "detail": "w7 (token 64) got the job at 1798123390.9994 while w6 (token 65, job 344) still held a valid lease until 1798123391.0173"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 490,
+          "detail": "w6 (token 86) got the job at 1798123391.1416 while w3 (token 87, job 490) still held a valid lease until 1798123391.1612"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 498,
+          "detail": "w3 (token 89) got the job at 1798123391.1614 while w6 (token 90, job 498) still held a valid lease until 1798123391.1896"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 630,
+          "detail": "w4 (token 220) got the job at 1798123392.4427 while w2 (token 221, job 630) still held a valid lease until 1798123392.4535"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 857,
+          "detail": "w5 (token 226) got the job at 1798123392.4532 while w4 (token 224, job 857) still held a valid lease until 1798123392.4704"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1209,
+          "detail": "w4 (token 174) got the job at 1798123392.2116 while w8 (token 173, job 1209) still held a valid lease until 1798123392.2226"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1346,
+          "detail": "w8 (token 190) got the job at 1798123392.3173 while w5 (token 189, job 1346) still held a valid lease until 1798123392.3407"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 27,
+          "detail": "w8 (token 249) got the job at 1798123392.5815 while w9 (token 248, job 27) still held a valid lease until 1798123392.5989"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 44,
+          "detail": "w8 (token 252) got the job at 1798123392.5953 while w5 (token 251, job 44) still held a valid lease until 1798123392.6115"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 210,
+          "detail": "w9 (token 275) got the job at 1798123392.6965 while w6 (token 274, job 210) still held a valid lease until 1798123392.7155"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 277,
+          "detail": "w2 (token 280) got the job at 1798123392.7174 while w6 (token 279, job 277) still held a valid lease until 1798123392.7436"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 372,
+          "detail": "w5 (token 296) got the job at 1798123392.8188 while w6 (token 295, job 372) still held a valid lease until 1798123392.8405"
+        }
+      ],
+      "kills": 45,
+      "pauses": 18,
+      "stats": {
+        "jobs": 1500,
+        "done": 1465,
+        "dead": 35,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1847,
+        "handler_runs_completed": 1545,
+        "duplicate_runs": 80,
+        "duplicate_rate": 0.054608,
+        "duplicate_causes": {
+          "killed": 76,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 79,
+        "stale_nacks_refused": 10,
+        "stale_writes_fenced": 16,
+        "leases_lost": 9,
+        "kills": 45,
+        "pauses": 18,
+        "self_reported_stalls": 9,
+        "ledger_records": 7164
+      },
+      "seconds": 24.27,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 51,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1002,
+      "ok": false,
+      "failed": [
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "lease-overlap",
+        "job": 2,
+        "detail": "w2 (token 3) got the job at 1798123415.1766 while w4 (token 1, job 2) still held a valid lease until 1798123415.1877"
+      },
+      "violations": [
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w2 (token 3) got the job at 1798123415.1766 while w4 (token 1, job 2) still held a valid lease until 1798123415.1877"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w3 (token 2) got the job at 1798123415.1767 while w2 (token 3, job 2) still held a valid lease until 1798123415.1880"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 4,
+          "detail": "w5 (token 5) got the job at 1798123415.1805 while w6 (token 4, job 4) still held a valid lease until 1798123415.2088"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 44,
+          "detail": "w5 (token 16) got the job at 1798123415.2265 while w7 (token 15, job 44) still held a valid lease until 1798123415.2429"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 153,
+          "detail": "w3 (token 36) got the job at 1798123415.2958 while w7 (token 35, job 153) still held a valid lease until 1798123415.3193"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 212,
+          "detail": "w8 (token 47) got the job at 1798123415.3476 while w3 (token 46, job 212) still held a valid lease until 1798123415.3644"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 226,
+          "detail": "w7 (token 53) got the job at 1798123415.3738 while w5 (token 54, job 226) still held a valid lease until 1798123416.7979"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 674,
+          "detail": "w10 (token 116) got the job at 1798123416.1447 while w11 (token 117, job 674) still held a valid lease until 1798123416.1672"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 22,
+          "detail": "w5 (token 243) got the job at 1798123417.9979 while w12 (token 244, job 22) still held a valid lease until 1798123418.0135"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 30,
+          "detail": "w5 (token 246) got the job at 1798123418.0147 while w12 (token 245, job 30) still held a valid lease until 1798123418.0344"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 64,
+          "detail": "w5 (token 253) got the job at 1798123418.0892 while w7 (token 252, job 64) still held a valid lease until 1798123418.1208"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 264,
+          "detail": "w7 (token 288) got the job at 1798123418.3699 while w14 (token 287, job 264) still held a valid lease until 1798123418.3842"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 571,
+          "detail": "w14 (token 466) got the job at 1798123420.1831 while w18 (token 467, job 571) still held a valid lease until 1798123420.2089"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 641,
+          "detail": "w15 (token 349) got the job at 1798123419.2095 while w4 (token 348, job 641) still held a valid lease until 1798123419.2287"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 964,
+          "detail": "w15 (token 391) got the job at 1798123419.6830 while w14 (token 390, job 964) still held a valid lease until 1798123419.7054"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 978,
+          "detail": "w15 (token 394) got the job at 1798123419.7068 while w14 (token 396, job 978) still held a valid lease until 1798123419.7263"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 978,
+          "detail": "w17 (token 395) got the job at 1798123419.7073 while w15 (token 394, job 978) still held a valid lease until 1798123419.7281"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1159,
+          "detail": "w13 (token 414) got the job at 1798123419.7955 while w4 (token 413, job 1159) still held a valid lease until 1798123419.8186"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1303,
+          "detail": "w4 (token 432) got the job at 1798123419.8939 while w14 (token 431, job 1303) still held a valid lease until 1798123419.9061"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1353,
+          "detail": "w14 (token 437) got the job at 1798123419.9395 while w4 (token 436, job 1353) still held a valid lease until 1798123419.9548"
+        }
+      ],
+      "kills": 60,
+      "pauses": 26,
+      "stats": {
+        "jobs": 1500,
+        "done": 1475,
+        "dead": 25,
+        "poison_jobs": 25,
+        "dead_after_faults_only": 0,
+        "deliveries": 1841,
+        "handler_runs_completed": 1555,
+        "duplicate_runs": 80,
+        "duplicate_rate": 0.054237,
+        "duplicate_causes": {
+          "killed": 73,
+          "paused": 2,
+          "stalled": 0
+        },
+        "stale_acks_refused": 75,
+        "stale_nacks_refused": 2,
+        "stale_writes_fenced": 15,
+        "leases_lost": 17,
+        "kills": 60,
+        "pauses": 26,
+        "self_reported_stalls": 16,
+        "ledger_records": 7121
+      },
+      "seconds": 26.4,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 66,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1003,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 2,
+        "detail": "ack from w2 with token 2 was accepted although token 3 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 2,
+          "detail": "ack from w2 with token 2 was accepted although token 3 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1286,
+          "detail": "ack from w35 with token 1817 was accepted although token 1818 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w2 (token 2) got the job at 1798123441.7526 while w3 (token 1, job 2) still held a valid lease until 1798123441.7805"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w4 (token 3) got the job at 1798123441.7527 while w2 (token 2, job 2) still held a valid lease until 1798123441.7821"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 12,
+          "detail": "w5 (token 6) got the job at 1798123441.7571 while w6 (token 5, job 12) still held a valid lease until 1798123441.7870"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 391,
+          "detail": "w6 (token 51) got the job at 1798123441.9719 while w2 (token 52, job 391) still held a valid lease until 1798123441.9950"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 468,
+          "detail": "w6 (token 65) got the job at 1798123442.0768 while w5 (token 66, job 468) still held a valid lease until 1798123442.1083"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 580,
+          "detail": "w6 (token 80) got the job at 1798123442.1828 while w5 (token 82, job 580) still held a valid lease until 1798123442.2020"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 622,
+          "detail": "w5 (token 86) got the job at 1798123442.2232 while w2 (token 85, job 622) still held a valid lease until 1798123442.2481"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 640,
+          "detail": "w5 (token 89) got the job at 1798123442.2490 while w2 (token 90, job 640) still held a valid lease until 1798123442.2723"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 669,
+          "detail": "w7 (token 203) got the job at 1798123443.0160 while w4 (token 204, job 669) still held a valid lease until 1798123443.0313"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 868,
+          "detail": "w1 (token 115) got the job at 1798123442.4031 while w6 (token 114, job 868) still held a valid lease until 1798123442.4189"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1086,
+          "detail": "w4 (token 207) got the job at 1798123443.0316 while w7 (token 206, job 1086) still held a valid lease until 1798123443.0526"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1281,
+          "detail": "w2 (token 154) got the job at 1798123442.6547 while w4 (token 153, job 1281) still held a valid lease until 1798123442.6704"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1369,
+          "detail": "w2 (token 169) got the job at 1798123442.7527 while w4 (token 168, job 1369) still held a valid lease until 1798123442.7818"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1383,
+          "detail": "w1 (token 172) got the job at 1798123442.7775 while w2 (token 171, job 1383) still held a valid lease until 1798123442.7987"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1394,
+          "detail": "w2 (token 175) got the job at 1798123442.7995 while w1 (token 174, job 1394) still held a valid lease until 1798123443.7991"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1493,
+          "detail": "w7 (token 188) got the job at 1798123442.9125 while w4 (token 187, job 1493) still held a valid lease until 1798123442.9376"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 138,
+          "detail": "w7 (token 241) got the job at 1798123443.2619 while w4 (token 242, job 138) still held a valid lease until 1798123443.2911"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 167,
+          "detail": "w7 (token 245) got the job at 1798123443.2884 while w3 (token 244, job 167) still held a valid lease until 1798123443.3080"
+        }
+      ],
+      "kills": 52,
+      "pauses": 18,
+      "stats": {
+        "jobs": 1500,
+        "done": 1473,
+        "dead": 27,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1833,
+        "handler_runs_completed": 1551,
+        "duplicate_runs": 78,
+        "duplicate_rate": 0.052953,
+        "duplicate_causes": {
+          "killed": 76,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 73,
+        "stale_nacks_refused": 5,
+        "stale_writes_fenced": 5,
+        "leases_lost": 10,
+        "kills": 52,
+        "pauses": 18,
+        "self_reported_stalls": 10,
+        "ledger_records": 7106
+      },
+      "seconds": 24.23,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 58,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1004,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 1238,
+        "detail": "ack from w34 with token 1352 was accepted although token 1353 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 1238,
+          "detail": "ack from w34 with token 1352 was accepted although token 1353 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w5 (token 4) got the job at 1798123466.1631 while w1 (token 1, job 2) still held a valid lease until 1798123466.1792"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w4 (token 2) got the job at 1798123466.1632 while w5 (token 4, job 2) still held a valid lease until 1798123466.1887"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w2 (token 3) got the job at 1798123466.1632 while w4 (token 2, job 2) still held a valid lease until 1798123466.1935"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 2,
+          "detail": "w3 (token 6) got the job at 1798123466.1633 while w4 (token 2, job 2) still held a valid lease until 1798123466.1935"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 101,
+          "detail": "w10 (token 196) got the job at 1798123468.2520 while w3 (token 197, job 101) still held a valid lease until 1798123468.2833"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 574,
+          "detail": "w5 (token 88) got the job at 1798123466.8830 while w2 (token 89, job 574) still held a valid lease until 1798123466.8955"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 657,
+          "detail": "w10 (token 202) got the job at 1798123468.3025 while w3 (token 201, job 657) still held a valid lease until 1798123468.3235"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 916,
+          "detail": "w2 (token 134) got the job at 1798123467.4005 while w1 (token 135, job 916) still held a valid lease until 1798123467.4267"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1190,
+          "detail": "w10 (token 159) got the job at 1798123467.9582 while w3 (token 160, job 1190) still held a valid lease until 1798123467.9931"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1216,
+          "detail": "w10 (token 218) got the job at 1798123468.4366 while w3 (token 219, job 1216) still held a valid lease until 1798123468.4561"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1241,
+          "detail": "w3 (token 167) got the job at 1798123468.0291 while w10 (token 166, job 1241) still held a valid lease until 1798123468.0454"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1421,
+          "detail": "w3 (token 185) got the job at 1798123468.1566 while w5 (token 184, job 1421) still held a valid lease until 1798123468.1707"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 65,
+          "detail": "w1 (token 241) got the job at 1798123468.8069 while w10 (token 240, job 65) still held a valid lease until 1798123468.8277"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 76,
+          "detail": "w1 (token 246) got the job at 1798123468.8443 while w11 (token 244, job 76) still held a valid lease until 1798123468.8605"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 198,
+          "detail": "w10 (token 265) got the job at 1798123469.0099 while w11 (token 264, job 198) still held a valid lease until 1798123469.0393"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 505,
+          "detail": "w3 (token 300) got the job at 1798123469.3452 while w12 (token 301, job 505) still held a valid lease until 1798123469.3671"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 580,
+          "detail": "w13 (token 312) got the job at 1798123469.4323 while w12 (token 311, job 580) still held a valid lease until 1798123469.4616"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1107,
+          "detail": "w14 (token 378) got the job at 1798123470.2641 while w13 (token 379, job 1107) still held a valid lease until 1798123470.2873"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 61,
+          "detail": "w20 (token 473) got the job at 1798123472.7797 while w21 (token 472, job 61) still held a valid lease until 1798123472.8080"
+        }
+      ],
+      "kills": 53,
+      "pauses": 28,
+      "stats": {
+        "jobs": 1500,
+        "done": 1473,
+        "dead": 27,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1814,
+        "handler_runs_completed": 1535,
+        "duplicate_runs": 62,
+        "duplicate_rate": 0.042091,
+        "duplicate_causes": {
+          "killed": 60,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 55,
+        "stale_nacks_refused": 10,
+        "stale_writes_fenced": 6,
+        "leases_lost": 13,
+        "kills": 53,
+        "pauses": 28,
+        "self_reported_stalls": 15,
+        "ledger_records": 7083
+      },
+      "seconds": 30.06,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 59,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1005,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 7,
+        "detail": "ack from w6 with token 2 was accepted although token 5 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 7,
+          "detail": "ack from w6 with token 2 was accepted although token 5 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 136,
+          "detail": "ack from w20 with token 490 was accepted although token 491 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 876,
+          "detail": "ack from w30 with token 1152 was accepted although token 1153 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 7,
+          "detail": "w4 (token 3) got the job at 1798123496.4007 while w1 (token 1, job 7) still held a valid lease until 1798123496.4209"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 7,
+          "detail": "w6 (token 2) got the job at 1798123496.4008 while w4 (token 3, job 7) still held a valid lease until 1798123496.4249"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 7,
+          "detail": "w2 (token 4) got the job at 1798123496.4008 while w4 (token 3, job 7) still held a valid lease until 1798123496.4249"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 7,
+          "detail": "w3 (token 5) got the job at 1798123496.4008 while w4 (token 3, job 7) still held a valid lease until 1798123496.4249"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 90,
+          "detail": "w6 (token 31) got the job at 1798123496.5032 while w3 (token 32, job 90) still held a valid lease until 1798123496.5240"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 838,
+          "detail": "w11 (token 233) got the job at 1798123499.0706 while w3 (token 232, job 838) still held a valid lease until 1798123499.0858"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 862,
+          "detail": "w7 (token 133) got the job at 1798123497.2580 while w8 (token 132, job 862) still held a valid lease until 1798123497.2745"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1349,
+          "detail": "w10 (token 191) got the job at 1798123498.0783 while w1 (token 190, job 1349) still held a valid lease until 1798123498.0980"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1370,
+          "detail": "w1 (token 195) got the job at 1798123498.0988 while w10 (token 194, job 1370) still held a valid lease until 1798123498.1227"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 128,
+          "detail": "w2 (token 292) got the job at 1798123499.6624 while w13 (token 291, job 128) still held a valid lease until 1798123500.6623"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 136,
+          "detail": "w12 (token 491) got the job at 1798123504.3287 while w20 (token 490, job 136) still held a valid lease until 1798123504.3476"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 834,
+          "detail": "w14 (token 499) got the job at 1798123504.3712 while w20 (token 500, job 834) still held a valid lease until 1798123504.3795"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1101,
+          "detail": "w20 (token 526) got the job at 1798123504.4822 while w14 (token 525, job 1101) still held a valid lease until 1798123504.4996"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1378,
+          "detail": "w14 (token 510) got the job at 1798123504.4096 while w20 (token 509, job 1378) still held a valid lease until 1798123504.4256"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 9,
+          "detail": "w14 (token 529) got the job at 1798123504.5000 while w20 (token 528, job 9) still held a valid lease until 1798123504.5277"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 24,
+          "detail": "w14 (token 534) got the job at 1798123504.5282 while w20 (token 533, job 24) still held a valid lease until 1798123504.5457"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 38,
+          "detail": "w20 (token 542) got the job at 1798123504.5599 while w14 (token 541, job 38) still held a valid lease until 1798123504.5881"
+        }
+      ],
+      "kills": 56,
+      "pauses": 27,
+      "stats": {
+        "jobs": 1500,
+        "done": 1465,
+        "dead": 35,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1859,
+        "handler_runs_completed": 1539,
+        "duplicate_runs": 74,
+        "duplicate_rate": 0.050512,
+        "duplicate_causes": {
+          "killed": 74,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 66,
+        "stale_nacks_refused": 14,
+        "stale_writes_fenced": 10,
+        "leases_lost": 16,
+        "kills": 56,
+        "pauses": 27,
+        "self_reported_stalls": 20,
+        "ledger_records": 7231
+      },
+      "seconds": 31.59,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 62,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1006,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 10,
+        "detail": "ack from w3 with token 7 was accepted although token 8 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 10,
+          "detail": "ack from w3 with token 7 was accepted although token 8 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 507,
+          "detail": "ack from w18 with token 707 was accepted although token 708 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 918,
+          "detail": "ack from w34 with token 1172 was accepted although token 1173 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 5,
+          "detail": "w5 (token 2) got the job at 1798123528.1713 while w3 (token 1, job 5) still held a valid lease until 1798123528.1892"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 5,
+          "detail": "w2 (token 3) got the job at 1798123528.1714 while w5 (token 2, job 5) still held a valid lease until 1798123528.1893"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 5,
+          "detail": "w6 (token 4) got the job at 1798123528.1716 while w5 (token 2, job 5) still held a valid lease until 1798123528.1893"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 5,
+          "detail": "w4 (token 6) got the job at 1798123528.1716 while w6 (token 4, job 5) still held a valid lease until 1798123528.1952"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 5,
+          "detail": "w1 (token 5) got the job at 1798123528.1716 while w6 (token 4, job 5) still held a valid lease until 1798123528.1952"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 10,
+          "detail": "w5 (token 8) got the job at 1798123528.1895 while w3 (token 7, job 10) still held a valid lease until 1798123528.2028"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 138,
+          "detail": "w5 (token 26) got the job at 1798123528.2473 while w2 (token 26, job 138) still held a valid lease until 1798123528.2583"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 194,
+          "detail": "w5 (token 33) got the job at 1798123528.2778 while w6 (token 34, job 194) still held a valid lease until 1798123528.2979"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 384,
+          "detail": "w6 (token 54) got the job at 1798123528.3498 while w5 (token 55, job 384) still held a valid lease until 1798123528.3749"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 430,
+          "detail": "w2 (token 61) got the job at 1798123528.3711 while w6 (token 60, job 430) still held a valid lease until 1798123528.3915"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 461,
+          "detail": "w5 (token 67) got the job at 1798123528.3918 while w6 (token 66, job 461) still held a valid lease until 1798123528.4113"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 489,
+          "detail": "w1 (token 70) got the job at 1798123528.4116 while w5 (token 71, job 489) still held a valid lease until 1798123528.4381"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 573,
+          "detail": "w4 (token 218) got the job at 1798123529.1856 while w2 (token 217, job 573) still held a valid lease until 1798123529.1969"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 869,
+          "detail": "w6 (token 117) got the job at 1798123528.6171 while w2 (token 116, job 869) still held a valid lease until 1798123528.6339"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 948,
+          "detail": "w4 (token 126) got the job at 1798123528.6651 while w6 (token 127, job 948) still held a valid lease until 1798123528.6902"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1118,
+          "detail": "w2 (token 147) got the job at 1798123528.7661 while w4 (token 146, job 1118) still held a valid lease until 1798123528.7840"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1153,
+          "detail": "w2 (token 208) got the job at 1798123529.1273 while w6 (token 207, job 1153) still held a valid lease until 1798123529.1444"
+        }
+      ],
+      "kills": 41,
+      "pauses": 24,
+      "stats": {
+        "jobs": 1500,
+        "done": 1461,
+        "dead": 39,
+        "poison_jobs": 39,
+        "dead_after_faults_only": 0,
+        "deliveries": 1806,
+        "handler_runs_completed": 1524,
+        "duplicate_runs": 63,
+        "duplicate_rate": 0.043121,
+        "duplicate_causes": {
+          "killed": 60,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 55,
+        "stale_nacks_refused": 16,
+        "stale_writes_fenced": 13,
+        "leases_lost": 7,
+        "kills": 41,
+        "pauses": 24,
+        "self_reported_stalls": 10,
+        "ledger_records": 6995
+      },
+      "seconds": 21.57,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 47,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1007,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 15,
+        "detail": "ack from w5 with token 4 was accepted although token 6 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 15,
+          "detail": "ack from w5 with token 4 was accepted although token 6 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 229,
+          "detail": "ack from w5 with token 31 was accepted although token 32 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 15,
+          "detail": "w5 (token 4) got the job at 1798123549.9049 while w2 (token 3, job 15) still held a valid lease until 1798123549.9200"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 15,
+          "detail": "w1 (token 6) got the job at 1798123549.9050 while w5 (token 4, job 15) still held a valid lease until 1798123549.9261"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 15,
+          "detail": "w4 (token 5) got the job at 1798123549.9050 while w5 (token 4, job 15) still held a valid lease until 1798123549.9261"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 189,
+          "detail": "w5 (token 27) got the job at 1798123549.9906 while w2 (token 28, job 189) still held a valid lease until 1798123550.0096"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 229,
+          "detail": "w2 (token 32) got the job at 1798123550.0099 while w5 (token 31, job 229) still held a valid lease until 1798123550.0294"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 356,
+          "detail": "w3 (token 46) got the job at 1798123550.0645 while w6 (token 47, job 356) still held a valid lease until 1798123550.0787"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 708,
+          "detail": "w2 (token 87) got the job at 1798123550.2567 while w7 (token 88, job 708) still held a valid lease until 1798123550.2750"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 708,
+          "detail": "w6 (token 86) got the job at 1798123550.2568 while w2 (token 87, job 708) still held a valid lease until 1798123550.2751"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 721,
+          "detail": "w2 (token 91) got the job at 1798123550.2754 while w7 (token 90, job 721) still held a valid lease until 1798123550.3041"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 737,
+          "detail": "w5 (token 97) got the job at 1798123550.3024 while w2 (token 96, job 737) still held a valid lease until 1798123550.3183"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 737,
+          "detail": "w3 (token 220) got the job at 1798123552.6437 while w9 (token 219, job 737) still held a valid lease until 1798123552.6684"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 864,
+          "detail": "w7 (token 120) got the job at 1798123550.3926 while w6 (token 121, job 864) still held a valid lease until 1798123550.4124"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1175,
+          "detail": "w9 (token 166) got the job at 1798123550.7708 while w6 (token 167, job 1175) still held a valid lease until 1798123550.7884"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 167,
+          "detail": "w9 (token 278) got the job at 1798123553.1791 while w12 (token 277, job 167) still held a valid lease until 1798123553.2005"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 201,
+          "detail": "w12 (token 284) got the job at 1798123553.2207 while w9 (token 283, job 201) still held a valid lease until 1798123553.2461"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 219,
+          "detail": "w10 (token 291) got the job at 1798123553.2661 while w12 (token 290, job 219) still held a valid lease until 1798123553.2837"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 263,
+          "detail": "w6 (token 469) got the job at 1798123555.2335 while w13 (token 468, job 263) still held a valid lease until 1798123555.2511"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 911,
+          "detail": "w10 (token 384) got the job at 1798123554.7333 while w13 (token 385, job 911) still held a valid lease until 1798123554.7476"
+        }
+      ],
+      "kills": 55,
+      "pauses": 27,
+      "stats": {
+        "jobs": 1500,
+        "done": 1460,
+        "dead": 40,
+        "poison_jobs": 40,
+        "dead_after_faults_only": 0,
+        "deliveries": 1887,
+        "handler_runs_completed": 1552,
+        "duplicate_runs": 92,
+        "duplicate_rate": 0.063014,
+        "duplicate_causes": {
+          "killed": 87,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 84,
+        "stale_nacks_refused": 10,
+        "stale_writes_fenced": 6,
+        "leases_lost": 11,
+        "kills": 55,
+        "pauses": 27,
+        "self_reported_stalls": 17,
+        "ledger_records": 7288
+      },
+      "seconds": 27.89,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 61,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1008,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group",
+        "duplicates"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 46,
+        "detail": "ack from w3 with token 6 was accepted although token 7 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 46,
+          "detail": "ack from w3 with token 6 was accepted although token 7 had been issued"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 10,
+          "detail": "w1 (token 2) got the job at 1798123577.9817 while w2 (token 1, job 10) still held a valid lease until 1798123577.9979"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 10,
+          "detail": "w3 (token 3) got the job at 1798123577.9817 while w1 (token 2, job 10) still held a valid lease until 1798123577.9992"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 11,
+          "detail": "w5 (token 5) got the job at 1798123577.9865 while w6 (token 4, job 11) still held a valid lease until 1798123578.0072"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 46,
+          "detail": "w2 (token 7) got the job at 1798123577.9982 while w3 (token 6, job 46) still held a valid lease until 1798123578.0225"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 146,
+          "detail": "w1 (token 19) got the job at 1798123578.0455 while w6 (token 20, job 146) still held a valid lease until 1798123578.0661"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 163,
+          "detail": "w2 (token 24) got the job at 1798123578.0648 while w1 (token 23, job 163) still held a valid lease until 1798123578.0842"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 269,
+          "detail": "w3 (token 39) got the job at 1798123578.1237 while w2 (token 38, job 269) still held a valid lease until 1798123578.1466"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 310,
+          "detail": "w5 (token 46) got the job at 1798123578.1571 while w3 (token 48, job 310) still held a valid lease until 1798123578.1765"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 355,
+          "detail": "w5 (token 52) got the job at 1798123578.1768 while w3 (token 53, job 355) still held a valid lease until 1798123578.1952"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 429,
+          "detail": "w2 (token 64) got the job at 1798123578.2241 while w6 (token 65, job 429) still held a valid lease until 1798123578.2426"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 643,
+          "detail": "w5 (token 87) got the job at 1798123578.3207 while w1 (token 86, job 643) still held a valid lease until 1798123578.3304"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 720,
+          "detail": "w6 (token 96) got the job at 1798123578.3558 while w3 (token 95, job 720) still held a valid lease until 1798123578.3812"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 806,
+          "detail": "w1 (token 107) got the job at 1798123578.3990 while w6 (token 106, job 806) still held a valid lease until 1798123578.4210"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 831,
+          "detail": "w6 (token 111) got the job at 1798123578.4216 while w1 (token 110, job 831) still held a valid lease until 1798123578.4514"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 971,
+          "detail": "w10 (token 217) got the job at 1798123579.4947 while w1 (token 216, job 971) still held a valid lease until 1798123580.4135"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1134,
+          "detail": "w2 (token 151) got the job at 1798123578.7281 while w7 (token 150, job 1134) still held a valid lease until 1798123578.7413"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 34,
+          "detail": "w10 (token 212) got the job at 1798123579.4706 while w1 (token 213, job 34) still held a valid lease until 1798123579.4942"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 164,
+          "detail": "w19 (token 446) got the job at 1798123582.0720 while w18 (token 445, job 164) still held a valid lease until 1798123582.0966"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 216,
+          "detail": "w16 (token 463) got the job at 1798123582.1571 while w19 (token 462, job 216) still held a valid lease until 1798123582.1638"
+        }
+      ],
+      "kills": 44,
+      "pauses": 25,
+      "stats": {
+        "jobs": 1500,
+        "done": 1471,
+        "dead": 29,
+        "poison_jobs": 29,
+        "dead_after_faults_only": 0,
+        "deliveries": 1805,
+        "handler_runs_completed": 1539,
+        "duplicate_runs": 68,
+        "duplicate_rate": 0.046227,
+        "duplicate_causes": {
+          "killed": 64,
+          "paused": 2,
+          "stalled": 0
+        },
+        "stale_acks_refused": 62,
+        "stale_nacks_refused": 11,
+        "stale_writes_fenced": 5,
+        "leases_lost": 12,
+        "kills": 44,
+        "pauses": 25,
+        "self_reported_stalls": 14,
+        "ledger_records": 7041
+      },
+      "seconds": 25.02,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 50,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1009,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "lease-overlap",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 1240,
+        "detail": "ack from w26 with token 1358 was accepted although token 1365 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 1240,
+          "detail": "ack from w26 with token 1358 was accepted although token 1365 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1240,
+          "detail": "acknowledged 2 times"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1,
+          "detail": "w5 (token 5) got the job at 1798123603.1842 while w6 (token 1, job 1) still held a valid lease until 1798123603.2135"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1,
+          "detail": "w2 (token 2) got the job at 1798123603.1843 while w5 (token 5, job 1) still held a valid lease until 1798123603.2195"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1,
+          "detail": "w4 (token 3) got the job at 1798123603.1843 while w5 (token 5, job 1) still held a valid lease until 1798123603.2195"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1,
+          "detail": "w1 (token 4) got the job at 1798123603.1844 while w4 (token 3, job 1) still held a valid lease until 1798123603.2211"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 25,
+          "detail": "w6 (token 11) got the job at 1798123603.2320 while w2 (token 12, job 25) still held a valid lease until 1798123603.2462"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 332,
+          "detail": "w1 (token 63) got the job at 1798123603.4400 while w7 (token 62, job 332) still held a valid lease until 1798123603.4681"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 469,
+          "detail": "w1 (token 76) got the job at 1798123603.4965 while w2 (token 75, job 469) still held a valid lease until 1798123603.5206"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 501,
+          "detail": "w2 (token 80) got the job at 1798123603.5208 while w5 (token 81, job 501) still held a valid lease until 1798123603.5447"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 690,
+          "detail": "w1 (token 103) got the job at 1798123603.6148 while w5 (token 102, job 690) still held a valid lease until 1798123603.6415"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 789,
+          "detail": "w7 (token 120) got the job at 1798123603.7102 while w5 (token 119, job 789) still held a valid lease until 1798123603.7261"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 844,
+          "detail": "w7 (token 124) got the job at 1798123603.7270 while w5 (token 123, job 844) still held a valid lease until 1798123603.7402"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 931,
+          "detail": "w1 (token 132) got the job at 1798123603.7831 while w5 (token 131, job 931) still held a valid lease until 1798123603.8024"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1379,
+          "detail": "w1 (token 191) got the job at 1798123604.3948 while w5 (token 190, job 1379) still held a valid lease until 1798123605.3944"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 1440,
+          "detail": "w6 (token 198) got the job at 1798123604.6764 while w7 (token 197, job 1440) still held a valid lease until 1798123604.6881"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 90,
+          "detail": "w2 (token 444) got the job at 1798123606.8530 while w5 (token 443, job 90) still held a valid lease until 1798123606.8715"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 131,
+          "detail": "w1 (token 260) got the job at 1798123605.3332 while w3 (token 258, job 131) still held a valid lease until 1798123606.3330"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 531,
+          "detail": "w2 (token 295) got the job at 1798123605.6957 while w6 (token 294, job 531) still held a valid lease until 1798123605.7229"
+        },
+        {
+          "invariant": "lease-overlap",
+          "job": 619,
+          "detail": "w2 (token 431) got the job at 1798123606.7696 while w8 (token 430, job 619) still held a valid lease until 1798123606.7836"
+        }
+      ],
+      "kills": 47,
+      "pauses": 23,
+      "stats": {
+        "jobs": 1500,
+        "done": 1467,
+        "dead": 33,
+        "poison_jobs": 33,
+        "dead_after_faults_only": 0,
+        "deliveries": 1822,
+        "handler_runs_completed": 1530,
+        "duplicate_runs": 63,
+        "duplicate_rate": 0.042945,
+        "duplicate_causes": {
+          "killed": 63,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 57,
+        "stale_nacks_refused": 8,
+        "stale_writes_fenced": 8,
+        "leases_lost": 4,
+        "kills": 47,
+        "pauses": 23,
+        "self_reported_stalls": 7,
+        "ledger_records": 7058
+      },
+      "seconds": 23.8,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 53,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "claim-no-txn",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    }
+  ]
+}

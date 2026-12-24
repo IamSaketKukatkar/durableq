@@ -1,0 +1,48 @@
+run 1/40 seed 1: 1500 jobs, 39 kills, 26 pauses, 17 duplicate runs, 24.8 s: ok
+run 2/40 seed 2: 1500 jobs, 51 kills, 21 pauses, 15 duplicate runs, 25.9 s: ok
+run 3/40 seed 3: 1500 jobs, 42 kills, 20 pauses, 14 duplicate runs, 24.9 s: ok
+run 4/40 seed 4: 1500 jobs, 40 kills, 21 pauses, 12 duplicate runs, 26.4 s: ok
+run 5/40 seed 5: 1500 jobs, 62 kills, 27 pauses, 15 duplicate runs, 27.2 s: ok
+run 6/40 seed 6: 1500 jobs, 45 kills, 26 pauses, 17 duplicate runs, 28.6 s: ok
+run 7/40 seed 7: 1500 jobs, 47 kills, 20 pauses, 15 duplicate runs, 25.8 s: ok
+run 8/40 seed 8: 1500 jobs, 73 kills, 37 pauses, 16 duplicate runs, 35.2 s: ok
+run 9/40 seed 9: 1500 jobs, 53 kills, 22 pauses, 16 duplicate runs, 24.9 s: ok
+run 10/40 seed 10: 1500 jobs, 41 kills, 17 pauses, 12 duplicate runs, 20.1 s: ok
+run 11/40 seed 11: 1500 jobs, 66 kills, 27 pauses, 17 duplicate runs, 31.1 s: ok
+run 12/40 seed 12: 1500 jobs, 38 kills, 20 pauses, 15 duplicate runs, 23.0 s: ok
+run 13/40 seed 13: 1500 jobs, 41 kills, 15 pauses, 13 duplicate runs, 23.6 s: ok
+run 14/40 seed 14: 1500 jobs, 41 kills, 22 pauses, 15 duplicate runs, 23.0 s: ok
+run 15/40 seed 15: 1500 jobs, 25 kills, 11 pauses, 9 duplicate runs, 16.6 s: ok
+run 16/40 seed 16: 1500 jobs, 39 kills, 15 pauses, 13 duplicate runs, 19.7 s: ok
+run 17/40 seed 17: 1500 jobs, 55 kills, 20 pauses, 9 duplicate runs, 24.9 s: ok
+run 18/40 seed 18: 1500 jobs, 62 kills, 28 pauses, 13 duplicate runs, 28.3 s: ok
+run 19/40 seed 19: 1500 jobs, 69 kills, 25 pauses, 16 duplicate runs, 27.1 s: ok
+run 20/40 seed 20: 1500 jobs, 53 kills, 32 pauses, 16 duplicate runs, 32.5 s: ok
+run 21/40 seed 21: 1500 jobs, 45 kills, 20 pauses, 9 duplicate runs, 24.5 s: ok
+run 22/40 seed 22: 1500 jobs, 40 kills, 28 pauses, 17 duplicate runs, 25.4 s: ok
+run 23/40 seed 23: 1500 jobs, 38 kills, 17 pauses, 15 duplicate runs, 18.5 s: ok
+run 24/40 seed 24: 1500 jobs, 59 kills, 31 pauses, 13 duplicate runs, 29.2 s: ok
+run 25/40 seed 25: 1500 jobs, 72 kills, 39 pauses, 17 duplicate runs, 39.6 s: ok
+run 26/40 seed 26: 1500 jobs, 39 kills, 20 pauses, 11 duplicate runs, 21.3 s: ok
+run 27/40 seed 27: 1500 jobs, 47 kills, 22 pauses, 14 duplicate runs, 28.8 s: ok
+run 28/40 seed 28: 1500 jobs, 38 kills, 21 pauses, 14 duplicate runs, 19.0 s: ok
+run 29/40 seed 29: 1500 jobs, 52 kills, 25 pauses, 15 duplicate runs, 27.4 s: ok
+run 30/40 seed 30: 1500 jobs, 63 kills, 31 pauses, 14 duplicate runs, 31.8 s: ok
+run 31/40 seed 31: 1500 jobs, 38 kills, 20 pauses, 14 duplicate runs, 22.4 s: ok
+run 32/40 seed 32: 1500 jobs, 56 kills, 28 pauses, 15 duplicate runs, 23.8 s: ok
+run 33/40 seed 33: 1500 jobs, 56 kills, 27 pauses, 16 duplicate runs, 28.5 s: ok
+run 34/40 seed 34: 1500 jobs, 63 kills, 27 pauses, 15 duplicate runs, 29.1 s: ok
+run 35/40 seed 35: 1500 jobs, 60 kills, 28 pauses, 16 duplicate runs, 27.9 s: ok
+run 36/40 seed 36: 1500 jobs, 73 kills, 34 pauses, 23 duplicate runs, 30.6 s: ok
+run 37/40 seed 37: 1500 jobs, 26 kills, 14 pauses, 13 duplicate runs, 17.9 s: ok
+run 38/40 seed 38: 1500 jobs, 42 kills, 20 pauses, 17 duplicate runs, 24.3 s: ok
+run 39/40 seed 39: 1500 jobs, 55 kills, 21 pauses, 19 duplicate runs, 25.1 s: ok
+run 40/40 seed 40: 1500 jobs, 55 kills, 27 pauses, 13 duplicate runs, 25.2 s: ok
+mode: real processes (sigstop pauses)
+runs: 40   jobs: 60000   deliveries: 70560   workers per run: 6   lease: 1 s
+faults: 1999 hard kills, 952 pauses longer than the lease
+finished: 58841 done, 1159 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 585 (0.99% of done jobs): 528 after a kill, 55 after a pause, 2 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 379   stale side effects a fenced resource would drop: 51
+RESULT: all invariants held in 40 of 40 runs
+wall time: 1042.6 s

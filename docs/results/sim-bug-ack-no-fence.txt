@@ -1,0 +1,9 @@
+mode: simulation   PLANTED BUG: ack-no-fence
+runs: 2000   jobs: 240000   deliveries: 299623   workers per run: 4   lease: 1 s
+faults: 21770 hard kills, 16092 pauses longer than the lease
+finished: 235218 done, 4782 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 14782 (6.28% of done jobs): 11243 after a kill, 3539 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 6523   stale side effects a fenced resource would drop: 1520
+RESULT: 651 of 2000 runs broke an invariant: stale-ack (651 runs), fifo-group (249 runs)
+first: seed 1, stale-ack, job 46: ack from w6 with token 79 was accepted although token 117 had been issued
+wall time: 28.7 s

@@ -1,0 +1,19 @@
+run 1/10 seed 1000: 1500 jobs, 53 kills, 25 pauses, 19 duplicate runs, 27.7 s: VIOLATION stale-ack,fifo-group
+run 2/10 seed 1001: 1500 jobs, 44 kills, 19 pauses, 11 duplicate runs, 23.8 s: VIOLATION stale-ack
+run 3/10 seed 1002: 1500 jobs, 52 kills, 22 pauses, 10 duplicate runs, 22.4 s: VIOLATION stale-ack,fifo-group
+run 4/10 seed 1003: 1500 jobs, 50 kills, 18 pauses, 8 duplicate runs, 22.4 s: VIOLATION stale-ack,fifo-group
+run 5/10 seed 1004: 1500 jobs, 55 kills, 31 pauses, 15 duplicate runs, 30.4 s: VIOLATION stale-ack,fifo-group
+run 6/10 seed 1005: 1500 jobs, 51 kills, 24 pauses, 14 duplicate runs, 28.4 s: VIOLATION stale-ack,fifo-group
+run 7/10 seed 1006: 1500 jobs, 43 kills, 25 pauses, 15 duplicate runs, 23.0 s: VIOLATION stale-ack,fifo-group
+run 8/10 seed 1007: 1500 jobs, 51 kills, 21 pauses, 15 duplicate runs, 23.7 s: VIOLATION stale-ack
+run 9/10 seed 1008: 1500 jobs, 44 kills, 25 pauses, 18 duplicate runs, 24.4 s: VIOLATION stale-ack
+run 10/10 seed 1009: 1500 jobs, 45 kills, 22 pauses, 1 duplicate runs, 23.2 s: VIOLATION stale-ack,fifo-group
+mode: real processes (sigstop pauses)   PLANTED BUG: ack-no-fence
+runs: 10   jobs: 15000   deliveries: 17703   workers per run: 6   lease: 1 s
+faults: 488 hard kills, 232 pauses longer than the lease
+finished: 14684 done, 316 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 126 (0.86% of done jobs): 118 after a kill, 8 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 73   stale side effects a fenced resource would drop: 24
+RESULT: 10 of 10 runs broke an invariant: stale-ack (10 runs), fifo-group (7 runs)
+first: seed 1000, stale-ack, job 320: ack from w5 with token 42 was accepted although token 106 had been issued
+wall time: 251.9 s

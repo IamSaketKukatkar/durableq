@@ -1,0 +1,13 @@
+run 1/5 seed 500: 1500 jobs, 50 kills, 17 pauses, 24 duplicate runs, 24.9 s: ok
+run 2/5 seed 501: 1500 jobs, 64 kills, 24 pauses, 21 duplicate runs, 30.2 s: ok
+run 3/5 seed 502: 1500 jobs, 67 kills, 33 pauses, 25 duplicate runs, 34.6 s: ok
+run 4/5 seed 503: 1500 jobs, 55 kills, 20 pauses, 21 duplicate runs, 25.1 s: ok
+run 5/5 seed 504: 1500 jobs, 62 kills, 24 pauses, 21 duplicate runs, 27.4 s: ok
+mode: real processes (stall pauses)
+runs: 5   jobs: 7500   deliveries: 8919   workers per run: 6   lease: 1 s
+faults: 298 hard kills, 118 pauses longer than the lease
+finished: 7343 done, 157 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 112 (1.53% of done jobs): 108 after a kill, 4 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 50   stale side effects a fenced resource would drop: 4
+RESULT: all invariants held in 5 of 5 runs
+wall time: 144.2 s

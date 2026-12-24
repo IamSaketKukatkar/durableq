@@ -1,0 +1,9 @@
+mode: simulation   PLANTED BUG: claim-no-txn
+runs: 2000   jobs: 240000   deliveries: 333409   workers per run: 4   lease: 1 s
+faults: 24205 hard kills, 18101 pauses longer than the lease
+finished: 235218 done, 4782 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 46913 (19.94% of done jobs): 36870 after a kill, 3792 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 37593   stale side effects a fenced resource would drop: 1734
+RESULT: 2000 of 2000 runs broke an invariant: lease-overlap (2000 runs), fifo-group (1942 runs), duplicates (1611 runs), stale-ack (23 runs)
+first: seed 1, lease-overlap, job 4: w2 (token 2) got the job at 1000000.0015 while w3 (token 1, job 4) still held a valid lease until 1000000.0247
+wall time: 34.9 s

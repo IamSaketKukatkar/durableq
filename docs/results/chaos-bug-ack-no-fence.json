@@ -1,0 +1,1048 @@
+{
+  "totals": {
+    "runs": 10,
+    "runs_with_violations": 10,
+    "failed_invariants": {
+      "stale-ack": 10,
+      "fifo-group": 7
+    },
+    "jobs": 15000,
+    "done": 14684,
+    "dead": 316,
+    "deliveries": 17703,
+    "kills": 488,
+    "pauses": 232,
+    "duplicate_runs": 126,
+    "duplicate_causes": {
+      "killed": 118,
+      "paused": 8,
+      "stalled": 0
+    },
+    "stale_acks_refused": 73,
+    "stale_writes_fenced": 24,
+    "dead_after_faults_only": 0,
+    "duplicate_rate": 0.008581,
+    "first_failing": {
+      "seed": 1000,
+      "invariant": "stale-ack",
+      "job": 320,
+      "detail": "ack from w5 with token 42 was accepted although token 106 had been issued"
+    },
+    "mode": "real processes (sigstop pauses)",
+    "date": "2026-12-24",
+    "jobs_per_run": 1500,
+    "workers": 6,
+    "lease": 1.0,
+    "bug": "ack-no-fence",
+    "wall_seconds": 251.9
+  },
+  "runs": [
+    {
+      "seed": 1000,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 320,
+        "detail": "ack from w5 with token 42 was accepted although token 106 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 320,
+          "detail": "ack from w5 with token 42 was accepted although token 106 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 964,
+          "detail": "ack from w11 with token 452 was accepted although token 539 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 165,
+          "detail": "ack from w15 with token 684 was accepted although token 776 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 242,
+          "detail": "ack from w14 with token 676 was accepted although token 771 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1311,
+          "detail": "ack from w42 with token 1420 was accepted although token 1465 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1348,
+          "detail": "ack from w22 with token 1444 was accepted although token 1468 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1473,
+          "detail": "ack from w48 with token 1502 was accepted although token 1675 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 256,
+          "detail": "w14 (token 785) got a job of group g23 at 1798123636.2091 while w19 (token 771, job 242) still held a valid lease until 1798123636.3265"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 359,
+          "detail": "w14 (token 787) got a job of group g23 at 1798123636.2280 while w19 (token 771, job 242) still held a valid lease until 1798123636.3265"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 698,
+          "detail": "w14 (token 790) got a job of group g23 at 1798123636.2530 while w19 (token 771, job 242) still held a valid lease until 1798123636.3265"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 949,
+          "detail": "w14 (token 794) got a job of group g23 at 1798123636.2741 while w19 (token 771, job 242) still held a valid lease until 1798123636.3265"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 963,
+          "detail": "w14 (token 796) got a job of group g23 at 1798123636.2877 while w19 (token 771, job 242) still held a valid lease until 1798123636.3265"
+        }
+      ],
+      "kills": 53,
+      "pauses": 25,
+      "stats": {
+        "jobs": 1500,
+        "done": 1474,
+        "dead": 26,
+        "poison_jobs": 26,
+        "dead_after_faults_only": 0,
+        "deliveries": 1763,
+        "handler_runs_completed": 1493,
+        "duplicate_runs": 19,
+        "duplicate_rate": 0.01289,
+        "duplicate_causes": {
+          "killed": 18,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 11,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 3,
+        "leases_lost": 16,
+        "kills": 53,
+        "pauses": 25,
+        "self_reported_stalls": 18,
+        "ledger_records": 6862
+      },
+      "seconds": 27.7,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 59,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1001,
+      "ok": false,
+      "failed": [
+        "stale-ack"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 590,
+        "detail": "ack from w25 with token 973 was accepted although token 1087 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 590,
+          "detail": "ack from w25 with token 973 was accepted although token 1087 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 613,
+          "detail": "ack from w24 with token 1008 was accepted although token 1142 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1280,
+          "detail": "ack from w18 with token 1319 was accepted although token 1370 had been issued"
+        }
+      ],
+      "kills": 44,
+      "pauses": 19,
+      "stats": {
+        "jobs": 1500,
+        "done": 1465,
+        "dead": 35,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1774,
+        "handler_runs_completed": 1476,
+        "duplicate_runs": 11,
+        "duplicate_rate": 0.007509,
+        "duplicate_causes": {
+          "killed": 11,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 6,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 1,
+        "leases_lost": 8,
+        "kills": 44,
+        "pauses": 19,
+        "self_reported_stalls": 10,
+        "ledger_records": 6878
+      },
+      "seconds": 23.84,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 50,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1002,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 497,
+        "detail": "ack from w23 with token 811 was accepted although token 869 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 497,
+          "detail": "ack from w23 with token 811 was accepted although token 869 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1086,
+          "detail": "ack from w40 with token 1588 was accepted although token 1624 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1295,
+          "detail": "w48 (token 1671) got a job of group g16 at 1798123697.9234 while w42 (token 1624, job 1086) still held a valid lease until 1798123698.1778"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 509,
+          "detail": "w23 (token 975) got a job of group g9 at 1798123689.3090 while w21 (token 869, job 497) still held a valid lease until 1798123690.2757"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 583,
+          "detail": "w23 (token 978) got a job of group g9 at 1798123689.3295 while w21 (token 869, job 497) still held a valid lease until 1798123690.2757"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 982,
+          "detail": "w23 (token 982) got a job of group g9 at 1798123689.3528 while w21 (token 869, job 497) still held a valid lease until 1798123690.2757"
+        }
+      ],
+      "kills": 52,
+      "pauses": 22,
+      "stats": {
+        "jobs": 1500,
+        "done": 1475,
+        "dead": 25,
+        "poison_jobs": 25,
+        "dead_after_faults_only": 0,
+        "deliveries": 1761,
+        "handler_runs_completed": 1485,
+        "duplicate_runs": 10,
+        "duplicate_rate": 0.00678,
+        "duplicate_causes": {
+          "killed": 10,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 6,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 1,
+        "leases_lost": 6,
+        "kills": 52,
+        "pauses": 22,
+        "self_reported_stalls": 11,
+        "ledger_records": 6800
+      },
+      "seconds": 22.44,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 58,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1003,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 1388,
+        "detail": "ack from w6 with token 382 was accepted although token 478 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 1388,
+          "detail": "ack from w6 with token 382 was accepted although token 478 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1106,
+          "detail": "ack from w9 with token 465 was accepted although token 480 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 435,
+          "detail": "ack from w23 with token 779 was accepted although token 926 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 217,
+          "detail": "ack from w22 with token 812 was accepted although token 922 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1479,
+          "detail": "ack from w49 with token 1743 was accepted although token 1748 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 566,
+          "detail": "ack from w51 with token 1747 was accepted although token 1752 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 347,
+          "detail": "w22 (token 962) got a job of group g2 at 1798123712.0284 while w15 (token 922, job 217) still held a valid lease until 1798123712.2343"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 396,
+          "detail": "w22 (token 964) got a job of group g2 at 1798123712.0485 while w15 (token 922, job 217) still held a valid lease until 1798123712.2343"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 464,
+          "detail": "w22 (token 966) got a job of group g2 at 1798123712.0685 while w15 (token 922, job 217) still held a valid lease until 1798123712.2343"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 686,
+          "detail": "w22 (token 969) got a job of group g2 at 1798123712.1017 while w15 (token 922, job 217) still held a valid lease until 1798123712.2343"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 571,
+          "detail": "w51 (token 1756) got a job of group g13 at 1798123723.9655 while w48 (token 1752, job 566) still held a valid lease until 1798123724.0619"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 873,
+          "detail": "w51 (token 1757) got a job of group g13 at 1798123723.9865 while w48 (token 1752, job 566) still held a valid lease until 1798123724.0619"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 980,
+          "detail": "w51 (token 1758) got a job of group g13 at 1798123724.0140 while w48 (token 1752, job 566) still held a valid lease until 1798123724.0619"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1104,
+          "detail": "w51 (token 1759) got a job of group g13 at 1798123724.0291 while w48 (token 1752, job 566) still held a valid lease until 1798123724.0619"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1244,
+          "detail": "w51 (token 1760) got a job of group g13 at 1798123724.0529 while w48 (token 1752, job 566) still held a valid lease until 1798123724.0619"
+        }
+      ],
+      "kills": 50,
+      "pauses": 18,
+      "stats": {
+        "jobs": 1500,
+        "done": 1473,
+        "dead": 27,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1761,
+        "handler_runs_completed": 1481,
+        "duplicate_runs": 8,
+        "duplicate_rate": 0.005431,
+        "duplicate_causes": {
+          "killed": 7,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 4,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 1,
+        "leases_lost": 11,
+        "kills": 50,
+        "pauses": 18,
+        "self_reported_stalls": 10,
+        "ledger_records": 6826
+      },
+      "seconds": 22.36,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 56,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1004,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 889,
+        "detail": "ack from w12 with token 335 was accepted although token 380 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 889,
+          "detail": "ack from w12 with token 335 was accepted although token 380 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1434,
+          "detail": "ack from w8 with token 498 was accepted although token 570 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 150,
+          "detail": "ack from w27 with token 667 was accepted although token 782 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 18,
+          "detail": "ack from w31 with token 867 was accepted although token 1057 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 553,
+          "detail": "ack from w32 with token 944 was accepted although token 1062 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1035,
+          "detail": "ack from w34 with token 1185 was accepted although token 1349 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 105,
+          "detail": "w31 (token 1063) got a job of group g20 at 1798123739.1223 while w25 (token 1057, job 18) still held a valid lease until 1798123739.4566"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 240,
+          "detail": "w31 (token 1064) got a job of group g20 at 1798123739.1439 while w25 (token 1057, job 18) still held a valid lease until 1798123739.4566"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 373,
+          "detail": "w31 (token 1065) got a job of group g20 at 1798123739.1625 while w25 (token 1057, job 18) still held a valid lease until 1798123739.4566"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 401,
+          "detail": "w31 (token 1066) got a job of group g20 at 1798123739.1912 while w25 (token 1057, job 18) still held a valid lease until 1798123739.4566"
+        }
+      ],
+      "kills": 55,
+      "pauses": 31,
+      "stats": {
+        "jobs": 1500,
+        "done": 1473,
+        "dead": 27,
+        "poison_jobs": 27,
+        "dead_after_faults_only": 0,
+        "deliveries": 1768,
+        "handler_runs_completed": 1488,
+        "duplicate_runs": 15,
+        "duplicate_rate": 0.010183,
+        "duplicate_causes": {
+          "killed": 13,
+          "paused": 2,
+          "stalled": 0
+        },
+        "stale_acks_refused": 11,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 5,
+        "leases_lost": 16,
+        "kills": 55,
+        "pauses": 31,
+        "self_reported_stalls": 16,
+        "ledger_records": 6915
+      },
+      "seconds": 30.38,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 61,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1005,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 106,
+        "detail": "ack from w25 with token 649 was accepted although token 740 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 106,
+          "detail": "ack from w25 with token 649 was accepted although token 740 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 564,
+          "detail": "ack from w30 with token 1056 was accepted although token 1184 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1218,
+          "detail": "ack from w28 with token 1335 was accepted although token 1593 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 586,
+          "detail": "w30 (token 1259) got a job of group g24 at 1798123774.2060 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 797,
+          "detail": "w30 (token 1263) got a job of group g24 at 1798123774.2206 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 847,
+          "detail": "w30 (token 1267) got a job of group g24 at 1798123774.2469 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1099,
+          "detail": "w30 (token 1272) got a job of group g24 at 1798123774.2706 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1289,
+          "detail": "w30 (token 1373) got a job of group g24 at 1798123774.8006 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1307,
+          "detail": "w30 (token 1376) got a job of group g24 at 1798123774.8283 while w32 (token 1184, job 564) still held a valid lease until 1798123774.8737"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 198,
+          "detail": "w25 (token 775) got a job of group g28 at 1798123767.4840 while w26 (token 740, job 106) still held a valid lease until 1798123768.0531"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 248,
+          "detail": "w25 (token 777) got a job of group g28 at 1798123767.5052 while w26 (token 740, job 106) still held a valid lease until 1798123768.0531"
+        }
+      ],
+      "kills": 51,
+      "pauses": 24,
+      "stats": {
+        "jobs": 1500,
+        "done": 1465,
+        "dead": 35,
+        "poison_jobs": 35,
+        "dead_after_faults_only": 0,
+        "deliveries": 1795,
+        "handler_runs_completed": 1479,
+        "duplicate_runs": 14,
+        "duplicate_rate": 0.009556,
+        "duplicate_causes": {
+          "killed": 12,
+          "paused": 2,
+          "stalled": 0
+        },
+        "stale_acks_refused": 8,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 5,
+        "leases_lost": 10,
+        "kills": 51,
+        "pauses": 24,
+        "self_reported_stalls": 18,
+        "ledger_records": 6968
+      },
+      "seconds": 28.43,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 57,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1006,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 583,
+        "detail": "ack from w23 with token 911 was accepted although token 1068 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 583,
+          "detail": "ack from w23 with token 911 was accepted although token 1068 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 866,
+          "detail": "ack from w30 with token 1065 was accepted although token 1141 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1338,
+          "detail": "ack from w42 with token 1439 was accepted although token 1593 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1214,
+          "detail": "ack from w44 with token 1751 was accepted although token 1754 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1441,
+          "detail": "w42 (token 1668) got a job of group g7 at 1798123803.3526 while w40 (token 1593, job 1338) still held a valid lease until 1798123803.4939"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1455,
+          "detail": "w42 (token 1669) got a job of group g7 at 1798123803.3715 while w40 (token 1593, job 1338) still held a valid lease until 1798123803.4939"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1293,
+          "detail": "w30 (token 1152) got a job of group g35 at 1798123797.5519 while w35 (token 1141, job 866) still held a valid lease until 1798123798.3375"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1286,
+          "detail": "w44 (token 1758) got a job of group g34 at 1798123806.2452 while w48 (token 1754, job 1214) still held a valid lease until 1798123806.9129"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1322,
+          "detail": "w44 (token 1759) got a job of group g34 at 1798123806.2703 while w48 (token 1754, job 1214) still held a valid lease until 1798123806.9129"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1470,
+          "detail": "w44 (token 1760) got a job of group g34 at 1798123806.2933 while w48 (token 1754, job 1214) still held a valid lease until 1798123806.9129"
+        }
+      ],
+      "kills": 43,
+      "pauses": 25,
+      "stats": {
+        "jobs": 1500,
+        "done": 1461,
+        "dead": 39,
+        "poison_jobs": 39,
+        "dead_after_faults_only": 0,
+        "deliveries": 1762,
+        "handler_runs_completed": 1476,
+        "duplicate_runs": 15,
+        "duplicate_rate": 0.010267,
+        "duplicate_causes": {
+          "killed": 14,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 9,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 5,
+        "leases_lost": 11,
+        "kills": 43,
+        "pauses": 25,
+        "self_reported_stalls": 11,
+        "ledger_records": 6825
+      },
+      "seconds": 22.98,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 49,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1007,
+      "ok": false,
+      "failed": [
+        "stale-ack"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 909,
+        "detail": "ack from w4 with token 116 was accepted although token 201 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 909,
+          "detail": "ack from w4 with token 116 was accepted although token 201 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 458,
+          "detail": "ack from w5 with token 319 was accepted although token 497 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 442,
+          "detail": "ack from w14 with token 415 was accepted although token 535 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 568,
+          "detail": "ack from w24 with token 776 was accepted although token 788 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 825,
+          "detail": "ack from w31 with token 1100 was accepted although token 1177 had been issued"
+        }
+      ],
+      "kills": 51,
+      "pauses": 21,
+      "stats": {
+        "jobs": 1500,
+        "done": 1460,
+        "dead": 40,
+        "poison_jobs": 40,
+        "dead_after_faults_only": 0,
+        "deliveries": 1801,
+        "handler_runs_completed": 1475,
+        "duplicate_runs": 15,
+        "duplicate_rate": 0.010274,
+        "duplicate_causes": {
+          "killed": 14,
+          "paused": 1,
+          "stalled": 0
+        },
+        "stale_acks_refused": 7,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 1,
+        "leases_lost": 10,
+        "kills": 51,
+        "pauses": 21,
+        "self_reported_stalls": 12,
+        "ledger_records": 6930
+      },
+      "seconds": 23.7,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 57,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1008,
+      "ok": false,
+      "failed": [
+        "stale-ack"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 973,
+        "detail": "ack from w2 with token 116 was accepted although token 366 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 973,
+          "detail": "ack from w2 with token 116 was accepted although token 366 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 466,
+          "detail": "ack from w20 with token 797 was accepted although token 976 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 880,
+          "detail": "ack from w26 with token 1172 was accepted although token 1245 had been issued"
+        }
+      ],
+      "kills": 44,
+      "pauses": 25,
+      "stats": {
+        "jobs": 1500,
+        "done": 1471,
+        "dead": 29,
+        "poison_jobs": 29,
+        "dead_after_faults_only": 0,
+        "deliveries": 1752,
+        "handler_runs_completed": 1489,
+        "duplicate_runs": 18,
+        "duplicate_rate": 0.012237,
+        "duplicate_causes": {
+          "killed": 18,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 10,
+        "stale_nacks_refused": 1,
+        "stale_writes_fenced": 2,
+        "leases_lost": 11,
+        "kills": 44,
+        "pauses": 25,
+        "self_reported_stalls": 14,
+        "ledger_records": 6820
+      },
+      "seconds": 24.39,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 50,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    },
+    {
+      "seed": 1009,
+      "ok": false,
+      "failed": [
+        "stale-ack",
+        "fifo-group"
+      ],
+      "first_violation": {
+        "invariant": "stale-ack",
+        "job": 572,
+        "detail": "ack from w5 with token 80 was accepted although token 260 had been issued"
+      },
+      "violations": [
+        {
+          "invariant": "stale-ack",
+          "job": 572,
+          "detail": "ack from w5 with token 80 was accepted although token 260 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 201,
+          "detail": "ack from w19 with token 1222 was accepted although token 1311 had been issued"
+        },
+        {
+          "invariant": "stale-ack",
+          "job": 1491,
+          "detail": "ack from w23 with token 1451 was accepted although token 1534 had been issued"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 327,
+          "detail": "w19 (token 1328) got a job of group g43 at 1798123868.7323 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 388,
+          "detail": "w19 (token 1329) got a job of group g43 at 1798123868.7502 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 534,
+          "detail": "w19 (token 1330) got a job of group g43 at 1798123868.7735 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 747,
+          "detail": "w19 (token 1331) got a job of group g43 at 1798123868.7876 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1276,
+          "detail": "w19 (token 1335) got a job of group g43 at 1798123868.8764 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1330,
+          "detail": "w19 (token 1336) got a job of group g43 at 1798123868.9083 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1330,
+          "detail": "w19 (token 1340) got a job of group g43 at 1798123868.9846 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        },
+        {
+          "invariant": "fifo-group",
+          "job": 1330,
+          "detail": "w19 (token 1347) got a job of group g43 at 1798123869.1146 while w25 (token 1311, job 201) still held a valid lease until 1798123869.1201"
+        }
+      ],
+      "kills": 45,
+      "pauses": 22,
+      "stats": {
+        "jobs": 1500,
+        "done": 1467,
+        "dead": 33,
+        "poison_jobs": 33,
+        "dead_after_faults_only": 0,
+        "deliveries": 1766,
+        "handler_runs_completed": 1468,
+        "duplicate_runs": 1,
+        "duplicate_rate": 0.000682,
+        "duplicate_causes": {
+          "killed": 1,
+          "paused": 0,
+          "stalled": 0
+        },
+        "stale_acks_refused": 1,
+        "stale_nacks_refused": 0,
+        "stale_writes_fenced": 0,
+        "leases_lost": 3,
+        "kills": 45,
+        "pauses": 22,
+        "self_reported_stalls": 5,
+        "ledger_records": 6819
+      },
+      "seconds": 23.25,
+      "stuck": false,
+      "workers": 6,
+      "worker_processes_started": 51,
+      "unexpected_worker_exits": 0,
+      "pause_mode": "sigstop",
+      "lease": 1.0,
+      "bug": "ack-no-fence",
+      "sqlite": {
+        "sqlite_version": "3.55.0",
+        "journal_mode": "wal",
+        "synchronous": "NORMAL",
+        "fullfsync": false,
+        "busy_timeout_ms": 5000,
+        "wal_autocheckpoint_pages": 1000,
+        "page_size": 4096
+      }
+    }
+  ]
+}

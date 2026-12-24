@@ -1,0 +1,19 @@
+run 1/10 seed 1000: 1500 jobs, 57 kills, 27 pauses, 0 duplicate runs, 29.3 s: VIOLATION completed
+run 2/10 seed 1001: 1500 jobs, 50 kills, 19 pauses, 0 duplicate runs, 26.3 s: VIOLATION completed
+run 3/10 seed 1002: 1500 jobs, 58 kills, 25 pauses, 0 duplicate runs, 25.8 s: VIOLATION completed
+run 4/10 seed 1003: 1500 jobs, 51 kills, 18 pauses, 0 duplicate runs, 24.1 s: VIOLATION completed
+run 5/10 seed 1004: 1500 jobs, 55 kills, 31 pauses, 0 duplicate runs, 30.1 s: VIOLATION completed
+run 6/10 seed 1005: 1500 jobs, 50 kills, 24 pauses, 0 duplicate runs, 27.4 s: VIOLATION completed
+run 7/10 seed 1006: 1500 jobs, 47 kills, 27 pauses, 0 duplicate runs, 25.2 s: VIOLATION completed
+run 8/10 seed 1007: 1500 jobs, 55 kills, 26 pauses, 0 duplicate runs, 27.1 s: VIOLATION completed
+run 9/10 seed 1008: 1500 jobs, 58 kills, 28 pauses, 0 duplicate runs, 29.1 s: VIOLATION completed
+run 10/10 seed 1009: 1500 jobs, 51 kills, 27 pauses, 0 duplicate runs, 26.8 s: VIOLATION completed
+mode: real processes (sigstop pauses)   PLANTED BUG: lease-never-expires
+runs: 10   jobs: 15000   deliveries: 16601   workers per run: 6   lease: 1 s
+faults: 532 hard kills, 252 pauses longer than the lease
+finished: 13894 done, 295 dead-lettered (0 of them only because faults used up every attempt)
+duplicate runs: 0 (0.00% of done jobs): 0 after a kill, 0 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 0   stale side effects a fenced resource would drop: 0
+RESULT: 10 of 10 runs broke an invariant: completed (10 runs)
+first: seed 1000, completed, job 90: never finished: still 'leased' after 1 attempt(s)
+wall time: 273.0 s

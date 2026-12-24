@@ -1,0 +1,8 @@
+mode: simulation
+runs: 10000   jobs: 1200000   deliveries: 1501929   workers per run: 4   lease: 1 s
+faults: 110217 hard kills, 82154 pauses longer than the lease
+finished: 1176086 done, 23914 dead-lettered (1 of them only because faults used up every attempt)
+duplicate runs: 77433 (6.58% of done jobs): 58540 after a kill, 18893 after a pause, 0 after the worker's heartbeat thread was starved
+stale acks refused by the fencing check: 36095   stale side effects a fenced resource would drop: 7499
+RESULT: all invariants held in 10000 of 10000 runs
+wall time: 185.4 s
