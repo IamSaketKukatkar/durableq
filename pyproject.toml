@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "durableq"
+version = "0.1.0"
+description = "A durable at-least-once job queue on SQLite with leases, fencing tokens and a dead-letter queue, plus a chaos harness that kills real workers to prove no job is lost."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["job-queue", "sqlite", "at-least-once", "fencing-token", "dead-letter-queue", "fault-injection"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Distributed Computing",
+    "Topic :: Database",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "pip-audit>=2.7", "bandit>=1.7"]
+
+[project.scripts]
+durableq = "durableq.cli:main"
+
+[tool.setuptools]
+packages = ["durableq"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S311", "S108", "S603", "S607"]
+# The modules below use `random` for retry jitter and for seeded test
+# workloads and fault schedules. None of it is security sensitive.
+"durableq/queue.py" = ["S311"]
+"durableq/workload.py" = ["S311"]
+"durableq/sim.py" = ["S311"]
+"durableq/chaos.py" = ["S311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["procs: starts real worker processes (slower; deselect with -m 'not procs')"]
