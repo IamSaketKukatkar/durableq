@@ -40,6 +40,18 @@ def percentile(sorted_values: list[float], pct: float) -> float:
     return sorted_values[min(len(sorted_values), int(rank)) - 1]
 
 
+def load_average() -> float | None:
+    """1-minute load average, where the platform has one (not Windows).
+
+    Recorded with every benchmark because a number measured on a busy machine
+    means something different from one measured on an idle machine.
+    """
+    try:
+        return round(os.getloadavg()[0], 2)
+    except (AttributeError, OSError):
+        return None
+
+
 def machine() -> dict[str, Any]:
     return {
         "platform": platform.platform(),
@@ -157,6 +169,7 @@ def bench_end_to_end(
 def run_bench(
     jobs: int, worker_counts: list[int], synchronous: str, work_ms: list[float]
 ) -> dict[str, Any]:
+    load_before = load_average()
     probe_dir = tempfile.mkdtemp(prefix="durableq-bench-")
     try:
         probe = Queue(os.path.join(probe_dir, "q.db"), synchronous=synchronous)
@@ -180,6 +193,8 @@ def run_bench(
     return {
         "date": time.strftime("%Y-%m-%d"),
         "machine": machine(),
+        "load_average_1m_at_start": load_before,
+        "load_average_1m_at_end": load_average(),
         "sqlite_settings": pragmas,
         "payload_bytes": len(json.dumps(PAYLOAD, separators=(",", ":")).encode("utf-8")),
         "enqueue": enqueue,

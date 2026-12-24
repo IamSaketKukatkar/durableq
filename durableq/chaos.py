@@ -139,7 +139,7 @@ def _chaos_child(
 
     def on_event(event: dict[str, Any]) -> None:
         if event["event"] == "keeper_stalled":
-            # Self-reported: the heartbeat thread did not run for most of a lease.
+            # Self-reported: the heartbeat thread was held up for a large part of a lease.
             t1 = event["t"]
             ledger.write(
                 {"k": "starved", "w": worker_id, "t": t1, "t0": t1 - event["gap"], "t1": t1}

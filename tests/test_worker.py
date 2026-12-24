@@ -118,21 +118,27 @@ def test_max_jobs_stops_the_worker(rq):
     assert rq.pending("w") == 1
 
 
+def wait_until(condition, seconds=20.0):
+    """Poll instead of sleeping a fixed time, so a slow machine cannot break the test."""
+    deadline = time.monotonic() + seconds
+    while time.monotonic() < deadline:
+        if condition():
+            return True
+        time.sleep(0.01)
+    return False
+
+
 def test_heartbeat_keeps_a_long_job_from_being_redelivered(rq):
     rq.enqueue("w", "long")
     runs = []
+    events: list[dict] = []
+    done = threading.Event()
 
-    def handler(job):
-        runs.append(job.fence)
-        time.sleep(0.9)  # three times the lease
-
-    worker, events = make_worker(rq, handler, lease=0.3)
     thief_got = []
 
     def thief():
         other = Queue(rq.path)
-        deadline = time.monotonic() + 0.8
-        while time.monotonic() < deadline:
+        while not done.is_set():
             job = other.claim("w", worker="thief", lease=30)
             if job is not None:
                 thief_got.append(job)
@@ -140,12 +146,31 @@ def test_heartbeat_keeps_a_long_job_from_being_redelivered(rq):
         other.close()
 
     t = threading.Thread(target=thief)
-    t.start()
-    worker.run()
-    t.join()
+
+    def handler(job):
+        runs.append(job.fence)
+        t.start()  # only now, so the worker is the one who claimed the job first
+        # Run for about three lease times: wait until three heartbeats went out.
+        assert wait_until(lambda: names(events).count("heartbeat") >= 3)
+
+    worker = Worker(
+        rq,
+        "w",
+        handler,
+        worker_id="tester",
+        on_event=events.append,
+        lease=1.0,
+        poll=0.01,
+        max_jobs=1,
+    )
+    try:
+        worker.run()
+    finally:
+        done.set()
+        t.join()
     assert thief_got == []
     assert runs == [1] and rq.get(1).attempts == 1 and rq.get(1).state == "done"
-    assert names(events).count("heartbeat") >= 2
+    assert names(events).count("heartbeat") >= 3
 
 
 def test_frozen_worker_loses_its_lease_and_its_ack_is_refused(rq):
@@ -216,7 +241,7 @@ def test_abort_releases_the_job_without_using_an_attempt(rq):
     def handler(job):
         stop.set()
         abort.set()  # second Ctrl-C: do not wait for this handler
-        time.sleep(0.6)
+        wait_until(lambda: rq.get(job.id).state == "ready")  # a handler that will not stop
 
     worker, events = make_worker(rq, handler, exit_when_empty=False, lease=0.3)
     worker.run(stop, abort)
@@ -231,7 +256,7 @@ def test_grace_period_expiry_releases_the_job(rq):
 
     def handler(job):
         stop.set()
-        time.sleep(0.6)
+        wait_until(lambda: rq.get(job.id).state == "ready")
 
     worker, events = make_worker(rq, handler, exit_when_empty=False, lease=0.3, grace=0.1)
     worker.run(stop)
@@ -317,7 +342,7 @@ def test_describe_error_names_the_file_and_line():
     assert text.startswith("KeyError: 'missing' (test_worker.py:") and "in test_describe" in text
 
 
-def test_keeper_reports_when_it_could_not_run_for_most_of_a_lease(rq, monkeypatch):
+def test_keeper_reports_when_it_was_held_up_for_a_large_part_of_a_lease(rq, monkeypatch):
     """Simulate a frozen process: the keeper's clock jumps forward by a whole lease."""
     import durableq.worker as worker_module
 

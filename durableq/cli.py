@@ -620,7 +620,8 @@ def _chaos_text(t: dict[str, Any]) -> str:
         lines.append(f"RESULT: all invariants held in {t['runs']} of {t['runs']} runs")
     else:
         failed = ", ".join(
-            f"{name} ({count} runs)" for name, count in t["failed_invariants"].items()
+            f"{name} ({count} run{'' if count == 1 else 's'})"
+            for name, count in t["failed_invariants"].items()
         )
         lines.append(
             f"RESULT: {t['runs_with_violations']} of {t['runs']} runs broke an invariant: {failed}"
@@ -647,6 +648,11 @@ def cmd_bench(args: argparse.Namespace) -> int:
         return EXIT_OK
     m, s = result["machine"], result["sqlite_settings"]
     print(f"{m['platform']}, {m['cpu_count']} CPUs, Python {m['python']}, SQLite {m['sqlite']}")
+    if result["load_average_1m_at_start"] is not None:
+        print(
+            f"load average (1 min): {result['load_average_1m_at_start']} at start, "
+            f"{result['load_average_1m_at_end']} at end"
+        )
     print(
         f"journal_mode={s['journal_mode']} busy_timeout={s['busy_timeout_ms']}ms "
         f"wal_autocheckpoint={s['wal_autocheckpoint_pages']} pages page_size={s['page_size']} "

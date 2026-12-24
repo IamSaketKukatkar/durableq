@@ -23,8 +23,8 @@ Ledger records are dicts with at least `k` (kind), `w` (worker), `t` (time):
     nack       job, fence, ok
     lost       job, fence                 heartbeat was refused: lease is gone
     stall      t0, t1                     worker froze itself (portable pause)
-    starved    t0, t1                     worker noticed its heartbeat thread did not
-                                          run for most of a lease (frozen from outside,
+    starved    t0, t1                     worker noticed its heartbeat thread was held up
+                                          for over 0.3 of a lease (frozen from outside,
                                           no CPU, or blocked on the database lock)
 """
 

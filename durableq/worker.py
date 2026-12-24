@@ -319,18 +319,23 @@ class Worker:
 
     def _keeper(self) -> None:
         beat_every = self.lease / 3.0
-        tick = min(beat_every, 0.5)
+        # Wake twice per heartbeat interval, so heartbeats go out between a
+        # third and a half of a lease apart, never later.
+        tick = min(beat_every / 2.0, 0.5)
         if self.job_timeout is not None:
             tick = min(tick, self.job_timeout / 4.0)
         tick = max(tick, 0.005)
+        stall_limit = max(self.lease * 0.3, tick * 1.5)
         last = time.monotonic()
         while not self._keeper_stop.wait(tick):
             now = time.monotonic()
             gap, last = now - last, now
-            if gap > max(self.lease * 0.6, tick * 3):
-                # This thread did not get to run for most of a lease: the
-                # process was frozen, starved of CPU, or stuck waiting for the
-                # database. Worth a log line: the lease may have been lost.
+            if gap > stall_limit:
+                # This thread did not get to run (or was stuck in a database
+                # call) for a large part of a lease: the process was frozen,
+                # starved of CPU, or waiting for the write lock. Heartbeats are
+                # at most half a lease apart, so any delay that could cost us
+                # the lease is longer than this limit and gets a log line.
                 self._emit("keeper_stalled", gap=round(gap, 3))
             if not self._hb_gate.is_set():
                 continue
