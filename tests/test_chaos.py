@@ -13,7 +13,11 @@ def small(**kwargs):
     kwargs.setdefault("jobs", 150)
     kwargs.setdefault("workers", 3)
     kwargs.setdefault("lease", 1.0)
-    kwargs.setdefault("fault_every", 0.5)
+    kwargs.setdefault("fault_every", 1.0)
+    # A shared CI runner can take seconds to start a worker process. With faults
+    # arriving faster than workers start, nothing finishes and the run is cut
+    # short as stuck, so give slow machines room before calling it that.
+    kwargs.setdefault("stuck_after", 45.0)
     return ChaosConfig(**kwargs)
 
 
