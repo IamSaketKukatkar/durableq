@@ -377,8 +377,8 @@ def test_chaos_real_processes_from_the_cli(capsys):
         "80",
         "--workers",
         "2",
-        "--lease",
-        "0.5",
+        "--fault-every",
+        "1.0",
         "--pause-mode",
         "stall",
     )
