@@ -15,7 +15,7 @@ from durableq.worker import PermanentFailure
 
 def echo(job: Job) -> None:
     """Print the payload as one JSON line on stdout."""
-    sys.stdout.write(json.dumps({"job": job.id, "payload": job.payload}, ensure_ascii=False) + "\n")
+    sys.stdout.write(json.dumps({"job": job.id, "payload": job.payload}) + "\n")
     sys.stdout.flush()
 
 

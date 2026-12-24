@@ -136,9 +136,11 @@ def check(
             continue
         key = (rec["job"], rec["w"], rec["fence"])
         if kind == "claim":
-            leases[key] = _Lease(rec["job"], rec["w"], rec["fence"], rec["at"], rec["until"])
+            # A broken queue can hand out a job whose lease was already cleared.
+            until = rec["until"] if rec["until"] is not None else rec["at"]
+            leases[key] = _Lease(rec["job"], rec["w"], rec["fence"], rec["at"], until)
         elif kind == "hb":
-            if key in leases:
+            if key in leases and rec["until"] is not None:
                 leases[key].until = max(leases[key].until, rec["until"])
         elif kind == "finishing":
             if key in leases and leases[key].closed_at is None:
