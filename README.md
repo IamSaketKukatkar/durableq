@@ -555,8 +555,8 @@ Errors are one plain line on stderr, never a traceback.
   simulated seeds. A model checker that tries every interleaving of a small
   model would be the next step; I have not done that.
 * **Tested where I could run it.** The full chaos campaign ran on macOS only.
-  CI runs the test suite and a small chaos run on Linux, macOS and Windows,
-  but Windows has no SIGSTOP, so there the freeze is a cooperative one inside
+  CI runs the test suite and a small chaos run on Linux and Windows (macOS
+  runs were local), but Windows has no SIGSTOP, so there the freeze is a cooperative one inside
   the handler (it cannot land in the middle of a database transaction).
 * **Benchmarks are one run on one laptop**, not repeated, and they move a
   lot with whatever else the machine is doing.
