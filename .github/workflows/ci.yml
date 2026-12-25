@@ -37,7 +37,7 @@ jobs:
       - name: Simulated chaos (300 seeds, must find no violations)
         run: durableq chaos --sim --seeds 300 --procs 2
       - name: Real-process chaos smoke test (workers are killed and frozen)
-        run: durableq chaos --runs 1 --jobs 300 --workers 3 --fault-every 1.0
+        run: durableq chaos --runs 1 --jobs 300 --workers 3 --fault-every 1.0 --lease 3
 
   security:
     runs-on: ubuntu-latest

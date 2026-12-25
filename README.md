@@ -516,6 +516,15 @@ Errors are one plain line on stderr, never a traceback.
 
 ## Limitations (honest)
 
+* **One duplicate I cannot yet explain.** The real-process check says every
+  duplicate run must follow a kill, a freeze, or a late heartbeat that the
+  worker itself reported. With a 1 second lease on a heavily loaded machine,
+  one run broke that rule: once on a shared CI runner, and once in 30 runs
+  on my laptop with 12 processes hogging the CPU. The job ran a second time
+  with a newer fencing token, so a fenced resource would still refuse the
+  stale write. My guess is a claim that committed slowly and used up most of
+  its lease before the worker saw the job, but I have not caught it with a
+  full log, so that is a guess. The CI smoke run now uses a 3 second lease.
 * **At-least-once, not exactly-once.** A job can run twice (about 1% did
   under constant faults). Handlers must be idempotent.
 * **One writer, one machine, no replication.** See the end of "Performance".
